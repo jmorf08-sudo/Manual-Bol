@@ -1,0 +1,373 @@
+/*-- scss:defaults --*/
+
+//=====================================================
+// FUENTES
+//=====================================================
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Ubuntu:wght@400;500;700&display=swap');
+
+$font-family-sans-serif: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+$headings-font-family: 'Ubuntu', sans-serif;
+
+//=====================================================
+// COLORES CORPORATIVOS
+//=====================================================
+
+$primary:       #0C2E5B;
+$secondary:     #1E4F91;
+$success:       #28A745;
+
+$body-bg:       #FAFAFA;
+$body-color:    #2D3748;
+
+$link-color:    $secondary;
+
+$sidebar-bg:    #FFFFFF;
+$sidebar-color: #4A5568;
+
+
+/*-- scss:rules --*/
+
+//=====================================================
+// GENERAL
+//=====================================================
+
+body{
+    background:$body-bg;
+    color:$body-color;
+    font-family:$font-family-sans-serif;
+}
+
+main{
+    max-width:1200px;
+}
+
+main p{
+    line-height:1.8;
+    text-align:justify;
+    margin-bottom:1rem;
+}
+
+a{
+    color:$link-color;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+
+//=====================================================
+// SIDEBAR
+//=====================================================
+
+.sidebar{
+    background:$sidebar-bg;
+    box-shadow:2px 0 12px rgba(0,0,0,.05);
+    border-right:1px solid #E8EDF4;
+}
+
+.sidebar nav a{
+    transition:.20s ease;
+}
+
+.sidebar nav a:hover{
+    color:$primary;
+    padding-left:4px;
+}
+
+.sidebar-item-text{
+    font-size:.95rem;
+}
+
+.sidebar-item-container .active{
+    font-weight:600;
+    color:$primary;
+}
+
+
+//=====================================================
+// TITULOS
+//=====================================================
+h1{
+
+    border:none;
+
+    position:relative;
+
+    padding-left:20px;
+}
+
+h1::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:5px;
+
+    width:6px;
+
+    height:38px;
+
+    background:$secondary;
+
+    border-radius:5px;
+
+}
+h2 {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+//=====================================================
+// TABLAS
+//=====================================================
+
+table{
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 3px 12px rgba(0,0,0,.05);
+}
+
+thead{
+    background:$primary;
+    color:white;
+}
+
+th{
+    font-weight:600;
+}
+
+tbody tr:nth-child(even){
+    background:#F8FAFC;
+}
+
+
+//=====================================================
+// IMÁGENES
+//=====================================================
+
+img{
+    border-radius:8px;
+}
+
+.figure{
+    margin:2rem auto;
+}
+
+.figure img{
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+
+//=====================================================
+// CALLOUTS
+//=====================================================
+
+.callout {
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 4px 15px rgba(0,0,0,.08);
+}
+
+//=====================================================
+// BLOQUES DE CÓDIGO
+//=====================================================
+
+pre{
+    border-radius:8px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+
+//=====================================================
+// TABLA DE CONTENIDO DERECHA
+//=====================================================
+
+#TOC{
+    font-size:.9rem;
+}
+
+#TOC .active{
+    color:$primary;
+    font-weight:600;
+}
+
+
+//=====================================================
+// PIE DE PÁGINA
+//=====================================================
+
+.page-footer{
+
+    background:$primary;
+
+    color:white;
+
+    padding:1.5rem;
+
+    border:none;
+
+    font-size:.85rem;
+}
+
+.page-footer a{
+
+    color:white;
+}
+
+.page-footer img{
+
+    height:28px;
+
+    margin-left:.5rem;
+}
+
+
+//=====================================================
+// PORTADA
+//=====================================================
+
+.cover-page{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:2rem;
+
+    margin:0;
+
+    background:white;
+}
+
+.cover-page img{
+
+    width:100%;
+
+    max-width:1100px;
+
+    height:auto;
+
+    display:block;
+
+    border-radius:12px;
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.18);
+}
+.cover-title {
+  display: none;
+}
+
+
+//=====================================================
+// CAPTURAS DE PANTALLA
+//=====================================================
+
+.quarto-figure img{
+
+    border:1px solid #E2E8F0;
+
+    border-radius:10px;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.12);
+}
+
+
+//=====================================================
+// SCROLLBAR (CHROME)
+//=====================================================
+
+::-webkit-scrollbar{
+
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#B8C4D6;
+
+    border-radius:30px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:$secondary;
+}
+
+
+//=====================================================
+// SELECCIÓN DE TEXTO
+//=====================================================
+
+::selection{
+
+    background:rgba(30,79,145,.18);
+}
+/*=====================================================
+=              PORTADA FULL WIDTH                     =
+=====================================================*/
+
+.cover-full{
+
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+
+    width:100vw;
+
+    background:#f5f7fb;
+
+    display:flex;
+    justify-content:center;
+
+    padding:3rem 0 4rem;
+}
+
+.cover-full img{
+
+    width:min(90vw, 1200px);
+
+    height:auto;
+
+    display:block;
+
+    border-radius:14px;
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.22);
+}
+.cover-full{
+
+    background:#E9EEF5;
+}
+.card{
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+}
+img{
+
+    border-radius:12px;
+
+    border:1px solid #E2E8F0;
+
+    box-shadow:
+
+        0 8px 25px rgba(0,0,0,.15);
+
+}

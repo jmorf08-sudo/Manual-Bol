@@ -1,0 +1,89 @@
+# Anexos
+## Soporte Técnico
+
+Para consultas, dudas o incidencias relacionadas con el uso del sistema BOL, puede contactar al equipo de soporte técnico a través de los siguientes medios:
+
+- **Correo electrónico**: contacto@hmhsistemas.com.mx
+- **Teléfono**: 312 323 7023
+- **Horario de atención**: 9:00 a. m. a 6:00 p. m.
+
+{{< pagebreak >}}
+
+## Preguntas Frecuentes
+
+**¿Qué hago si no puedo iniciar sesión al sistema?**
+
+Verifique que su correo electrónico y contraseña sean correctos. Si el problema persiste, contacte al administrador del sistema para validar el estado de su cuenta.
+
+**¿Qué significan los colores en la tabla de viajes?**
+
+- Fila amarilla con ícono de advertencia: el viaje requiere atención, ya que puede contener información pendiente o datos por validar.
+- Fila con ícono verde de verificación: el viaje no presenta observaciones y su información está completa.
+
+**¿Qué diferencia hay entre un Previaje y un Viaje?**
+
+Un Previaje es una solicitud de transporte pendiente de validación. Una vez confirmada la información (cliente, origen, destino, mercancía), el Previaje se convierte en un Viaje operativo, disponible para su programación y seguimiento.
+
+**¿Cómo consulto la ubicación en tiempo real de una unidad?**
+
+Ingrese al módulo de Viajes y utilice la pestaña de Vista GPS, donde podrá ver el semáforo de conexión, la última ubicación reportada y visualizarla en el mapa.
+
+**¿Puedo consolidar más de un viaje en una sola unidad?**
+
+Sí, mediante la función Unir en Full, disponible en el módulo de Viajes, es posible agrupar cargas compatibles en un mismo viaje.
+
+**¿Qué hago si no encuentro un cliente, proveedor o ruta al crear un viaje?**
+
+Verifique primero en el módulo de Catálogos si el registro existe. Si no está disponible, puede crearlo desde ahí, o directamente desde el formulario de creación del viaje mediante las opciones correspondientes.
+
+
+## Glosario
+
+**BOL**
+: Nombre del sistema de gestión utilizado para la administración de viajes y operaciones logísticas.
+
+**BSL**
+: Referencia interna asignada a un viaje o embarque dentro del sistema.
+
+**CI**
+: Carta de Instrucciones. Documento que detalla los datos de identificación del viaje, su punto de carga, descripción de la carga, ruta, origen y destino.
+
+**ETA**
+: *Estimated Time of Arrival* (Hora Estimada de Llegada). Fecha y hora en la que se espera que la unidad llegue a su destino.
+
+**Full**
+: Consolidación de dos o más cargas compatibles en un mismo viaje, compartiendo el mismo recorrido y seguimiento.
+
+**GPS**
+: Sistema de Posicionamiento Global, utilizado para el rastreo en tiempo real de las unidades de transporte.
+
+**KPI**
+: *Key Performance Indicator* (Indicador Clave de Desempeño). Métrica utilizada para evaluar el rendimiento de la operación.
+
+**Pedimento**
+: Documento oficial requerido para operaciones aduanales de importación o exportación.
+
+**RFC**
+: Registro Federal de Contribuyentes. Identificador fiscal utilizado para clientes y proveedores en México.
+
+**TIF**
+: Tipo de dirección utilizada para clasificar ubicaciones dentro del catálogo de Direcciones.
+
+**Zona de No Parar**
+: Tramo o área identificada como de riesgo dentro de una ruta, en la cual se recomienda no realizar detenciones durante el trayecto.
+
+
+## Requisitos Técnicos
+
+Para el uso correcto del sistema BOL, se recomienda contar con lo siguiente:
+
+- **Navegador web**: versión actualizada de Google Chrome, Microsoft Edge o Mozilla Firefox.
+- **Conexión a internet**: estable, con velocidad mínima recomendada para el uso de mapas y actualización en tiempo real.
+- **Resolución de pantalla**: 1366x768 píxeles o superior, para una correcta visualización de tablas y gráficas.
+- **Dispositivo**: computadora de escritorio o laptop (el sistema no está optimizado para dispositivos móviles).
+
+## Control de Versiones
+
+| Versión | Fecha | Descripción | Autor |
+| --- | --- | --- | --- |
+| 1.0 | 20 de julio de 2026 | Versión inicial del manual | HMH Sistemas |

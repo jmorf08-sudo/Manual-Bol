@@ -1,0 +1,10 @@
+## Requisitos de acceso
+
+## Inicio de Sesión
+
+1. Ingrese a la URL del sistema.
+2. Capture correo electrónico y contraseña.
+3. Seleccione **Ingresar**.
+
+![Figura 1. Inicio de Sesión](imagenes/IMG-1.png){#fig-inicio-sesion}
+

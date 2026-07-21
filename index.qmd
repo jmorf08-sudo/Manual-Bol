@@ -1,0 +1,16 @@
+
+## Prefacio {.unnumbered}
+
+
+**BSL BOL Operador Logístico**  
+*Soluciones Integrales en Transporte y Logística*
+
+---
+
+Bienvenido al **Manual de Usuario de BSL BOL**, una guía diseñada para facilitar el uso del Sistema de Gestión de Exportaciones y Rastreo Logístico.
+
+En este documento se describen de manera clara y estructurada los principales módulos del sistema, incluyendo la administración de viajes, previajes, pre-programación, catálogos, dashboard, liquidaciones, notificaciones y configuración de cuenta.
+
+Su propósito es brindar a los usuarios la información necesaria para operar la plataforma de forma eficiente, optimizando los procesos logísticos y administrativos.
+
+**Versión:** 1.0

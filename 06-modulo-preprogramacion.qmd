@@ -1,0 +1,146 @@
+# Módulo de Pre-programación
+
+El módulo Pre-programación permite registrar y complementar la información necesaria de uno o varios viajes antes de que sean programados y asignados para su ejecución.
+
+En este módulo el usuario puede consultar los viajes pendientes, validar la información proporcionada por el cliente y completar los datos requeridos para continuar con el proceso logístico.
+
+1. Ingrese al sistema BOL.
+2. En el menú principal, seleccione el módulo **Viajes**.
+3. Haga clic en la opción **Pre-programación**.
+
+El sistema mostrará el listado de todos los viajes pendientes de pre-programación.
+
+![Figura 40. Pre-programación](imagenes/IMG-30.png){#fig-pre-programacion}
+
+### Confirmar uno o varios viajes
+
+1. Localice el viaje que desea confirmar.
+2. Marque la casilla de selección ubicada a la izquierda del registro (es posible seleccionar uno o varios viajes al mismo tiempo).
+3. Haga clic en el botón **Confirmar seleccionados**, ubicado en la parte superior de la pantalla.
+
+El sistema abrirá la ventana **Confirmar múltiples viajes**. Si se seleccionó más de un viaje, en la parte superior derecha se mostrará el indicador **Viaje X de Y**, indicando el avance del proceso.
+
+![Figura 41. Confirmar viaje](imagenes/IMG-31.png){#fig-confirmar-viaje}
+
+### Captura de la información del viaje
+
+#### **Tipo de viaje**
+
+1. Verifique que el tipo de viaje mostrado sea el correcto.
+2. En caso de estar habilitado, seleccione el tipo de viaje correspondiente desde la lista desplegable.
+
+#### **Referencia BSL**
+
+Verifique la referencia BSL asignada al viaje. Este campo es informativo y no requiere captura.
+
+#### **ETA**
+
+1. Revise la fecha estimada de llegada (ETA).
+2. Si el campo está habilitado, seleccione la fecha correspondiente utilizando el calendario.
+
+#### **Origen**
+
+1. Haga clic en el campo **Origen**.
+2. Seleccione una ubicación existente o capture una nueva.
+3. Si es necesario consultar la ubicación, haga clic en **Mapa**.
+4. Si el viaje cuenta con más de un punto de carga, haga clic en **Agregar origen** para registrar un origen adicional.
+
+#### **Fecha de carga**
+
+1. Haga clic sobre el campo **Fecha de carga**.
+2. Seleccione la fecha correspondiente utilizando el calendario.
+
+#### **Pedimento**
+
+Capture el número de **pedimento** cuando el viaje corresponda a una operación aduanal.
+
+#### **¿Es para BOL?**
+
+- Active el interruptor cuando el viaje corresponda a una operación de BOL.
+- Déjelo desactivado cuando no aplique.
+
+### Información del destino
+
+**Destino**
+
+1. Haga clic en el campo **Destino**.
+2. Seleccione el destino correspondiente.
+3. Para visualizar la ubicación, haga clic en **Mapa**.
+4. Si el viaje requiere más de un punto de entrega, haga clic en **Agregar destino**.
+
+**Ruta**
+
+1. Verifique la ruta mostrada por el sistema.
+2. En caso de estar habilitada la edición, seleccione la ruta correspondiente.
+
+### Información del cliente
+
+- Verifique que el nombre del cliente sea correcto.
+- Confirme que el RFC corresponda al cliente del viaje.
+
+**Nota:** estos campos normalmente son informativos y se llenan automáticamente.
+
+### Información de la mercancía
+
+Verifique la información registrada para la carga:
+
+- Peso.
+- Número de bultos.
+- Contenedor.
+- Tipo de carga.
+- Temperatura (cuando aplique).
+- Referencia del cliente.
+- Descripción de la mercancía.
+
+En caso de que algún campo permita edición, capture la información correspondiente.
+
+### Requerimientos de transporte
+
+1. Localice el apartado **Requerimientos de transporte**.
+2. Registre las observaciones o necesidades especiales del viaje, cuando existan.
+
+**Ejemplos:**
+
+- Unidad refrigerada.
+- Custodia.
+- Maniobras especiales.
+- Material peligroso.
+
+### Confirmar el viaje
+
+Una vez validada toda la información, haga clic en **Confirmar viaje y continuar**.
+
+- El sistema guardará la información capturada.
+- Si existen más viajes seleccionados, abrirá automáticamente el siguiente registro.
+- Si era el último viaje, finalizará el proceso y regresará al listado de pre-programación.
+
+Si no desea confirmar el viaje en ese momento, haga clic en **Omitir**. El sistema dejará pendiente el viaje actual y abrirá el siguiente viaje seleccionado.
+
+Si desea salir sin guardar la información, haga clic en **Cancelar**.
+
+#### Filtros
+
+![Figura 42. Filtros pre-programación](imagenes/IMG-32.png){#fig-filtros-preprogramacion}
+
+1. Haga clic en **Filtros**.
+2. Capture los criterios de búsqueda deseados (**Cliente**, **Tipo de Carga**, **Aduana**, **Destino**).
+3. Aplique los filtros.
+
+El sistema mostrará únicamente los viajes que cumplan con los criterios seleccionados.
+
+#### Columnas
+
+1. Haga clic en **Columnas**.
+2. Seleccione las columnas que desea mostrar u ocultar.
+
+![Figura 43. Columnas pre-programación](imagenes/IMG-33.png){#fig-columnas-preprogramacion}
+
+La tabla actualizará la información visible conforme a la selección realizada.
+
+### Acciones por registro
+
+Cada viaje cuenta con acciones individuales disponibles desde la última columna de la tabla. Dependiendo de los permisos del usuario, es posible:
+
+- Consultar la información del viaje.
+- Confirmar el viaje de forma individual.
+- Cancelar o eliminar el registro.

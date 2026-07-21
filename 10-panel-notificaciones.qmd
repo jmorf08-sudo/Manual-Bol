@@ -1,0 +1,71 @@
+# Panel de Notificaciones
+
+El Panel de Notificaciones permite consultar de forma centralizada los eventos relevantes generados por el sistema, como actualizaciones de viajes, cartas de instrucción, asignaciones de operadores y equipos, así como cambios en referencias y otros procesos operativos.
+
+![Figura 83. Panel de notificaciones](imagenes/IMG-63.png){#fig-panel-notificaciones}
+
+## Acceso
+
+1. Haga clic en el **ícono de Notificaciones** ubicado en la parte superior de la aplicación.
+2. Se desplegará el panel de notificaciones.
+
+### Funcionalidades
+
+**Búsqueda**
+
+En la parte superior del panel se encuentra el campo **Cadena de búsqueda**, que permite localizar notificaciones específicas mediante palabras clave, como:
+
+- Número de referencia.
+- Número de viaje.
+- Operador.
+- Equipo.
+- Tipo de notificación.
+
+La lista se actualizará conforme se escriba el criterio de búsqueda.
+
+**Filtros por estado**
+
+El panel organiza las notificaciones en tres categorías:
+
+- **Todo**: muestra todas las notificaciones.
+- **Nuevas**: muestra únicamente las notificaciones pendientes de revisión.
+- **Leídas**: muestra las notificaciones que ya fueron marcadas como leídas.
+
+**Marcar todo como leído**
+
+El botón **Marcar todo como leído** cambia el estado de todas las notificaciones pendientes a **Leídas**, facilitando la administración del panel.
+
+**Filtro de notificaciones**
+
+El botón **Filtro** permite aplicar criterios adicionales para visualizar únicamente determinados tipos de notificaciones, de acuerdo con la configuración disponible en el sistema.
+
+![Figura 84. Filtro notificaciones](imagenes/IMG-64.png){#fig-filtro-notificaciones}
+
+**Información de cada notificación**
+
+![Figura 85. Detalle notificación](imagenes/IMG-65.png){#fig-detalle-notificacion}
+
+Cada registro muestra información relevante del evento, incluyendo:
+
+- Tipo de notificación.
+- Referencia o viaje relacionado.
+- Descripción del cambio realizado.
+- Campos modificados, cuando aplique.
+- Fecha y hora en que se generó la notificación.
+- Estado de la notificación (por ejemplo, **Nueva**).
+
+Dependiendo del tipo de evento, la notificación puede incluir información como:
+
+- Actualización de información en RECO.
+- Modificación de una carta de instrucción.
+- Asignación de operador.
+- Asignación de equipo.
+- Cambios en proveedores, temperatura requerida, fechas de despacho, entre otros.
+
+**Consulta del detalle**
+
+Al seleccionar una notificación, el sistema dirige al usuario al registro o módulo correspondiente para consultar el detalle del cambio o continuar con el proceso relacionado.
+
+- Las notificaciones identificadas como **Nueva** permanecerán en ese estado hasta que sean consultadas o marcadas como leídas.
+- El historial de notificaciones permite dar seguimiento a las modificaciones realizadas dentro del sistema.
+- Se recomienda revisar periódicamente las notificaciones para mantenerse informado sobre los cambios que impactan la operación.

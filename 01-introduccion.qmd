@@ -1,0 +1,28 @@
+# Introducción
+
+## Objetivo del Manual
+
+El presente manual tiene como objetivo proporcionar a los usuarios las instrucciones necesarias para utilizar correctamente el Sistema de Gestión de Exportaciones y Rastreo Logístico, permitiendo el monitoreo, control y seguimiento de unidades terrestres y marítimas involucradas en operaciones de comercio exterior.
+
+A través de este documento, el usuario encontrará las instrucciones necesarias para operar cada uno de los módulos del sistema, desde el acceso inicial hasta la gestión avanzada de viajes, catálogos, liquidaciones y reportes ejecutivos.
+
+## Alcance
+
+Este documento está dirigido a:
+
+- Operadores logísticos.
+- Coordinadores de tráfico.
+- Personal de exportaciones.
+- Supervisores.
+- Administradores del sistema.
+
+Este manual permitirá a los usuarios:
+
+- Gestionar y dar seguimiento a los viajes asignados.
+- Confirmar y programar operaciones de transporte.
+- Administrar la información de clientes, proveedores, usuarios y equipos.
+- Consultar indicadores de desempeño y rentabilidad.
+- Registrar y controlar gastos, servicios y facturación asociados a cada operación.
+- Configurar los accesos y permisos del sistema conforme al rol de cada usuario.
+
+A lo largo del manual se incluyen capturas de pantalla, procedimientos paso a paso y consideraciones importantes para facilitar el aprendizaje y garantizar el uso correcto de cada funcionalidad.

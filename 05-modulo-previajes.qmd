@@ -1,0 +1,67 @@
+# Módulo de Previajes
+
+![Figura 35. Módulo previajes](imagenes/IMG-27.png){#fig-modulo-previajes}
+
+El módulo Previajes se utiliza para recibir, revisar y preparar solicitudes de transporte antes de convertirlas en viajes operativos.
+
+Aquí se muestran las referencias enviadas por el cliente o capturadas previamente, con información como cliente, mercancía, origen, destino y fecha estimada. Antes de que un viaje pueda ser programado y asignado a una unidad, debe pasar por este proceso de validación.
+
+## Funciones principales
+
+- Revisar la información recibida antes de crear el viaje definitivo.
+- Validar cliente, origen, destino y mercancía.
+- Completar datos faltantes como pedimento, ruta o fecha de carga.
+- Confirmar uno o varios registros para convertirlos en viajes.
+- Evitar errores antes de la programación y asignación operativa.
+
+## Confirmar Previajes
+
+![Figura 36. Confirmar previaje](imagenes/IMG-28.png){#fig-confirmar-previaje}
+
+1. Ingrese al módulo **Previajes**.
+2. Localice los previajes que desea confirmar utilizando la barra de búsqueda o los filtros disponibles.
+3. Seleccione uno o varios previajes marcando la casilla de verificación correspondiente.
+4. Seleccione **Confirmar Seleccionados**.
+5. Para cada previaje seleccionado, revise y complete la información del viaje:
+   - **Tipo de viaje**.
+   - **Referencia BSL**.
+   - **ETA**.
+   - **Origen**.
+   - **Fecha de carga**.
+   - **Pedimento** (si aplica).
+   - **Destino**.
+   - **Ruta**.
+   - **Cliente**.
+   - **Información de la mercancía** (peso, contenedor, tipo de carga, referencia del cliente y descripción).
+   - **Requerimientos de transporte** (si aplica).
+6. Si el cliente no existe en el catálogo, seleccione **Crear este Cliente** para registrarlo.
+7. Seleccione **Confirmar Viaje y Continuar** para guardar el viaje y continuar con el siguiente previaje.
+
+![Figura 37. Confirmar previajes](imagenes/IMG-76.png){#fig-confirmar-previajes-76}
+
+8. Repita el proceso hasta confirmar todos los previajes seleccionados.
+
+## Consideraciones
+
+- Es posible confirmar uno o varios previajes en una misma operación.
+- El sistema indica el progreso del proceso mediante un contador (por ejemplo: **Viaje 1 de 2**).
+- Si un previaje no debe confirmarse en ese momento, seleccione **Omitir** para continuar con el siguiente.
+- Para cancelar el proceso sin guardar cambios, seleccione **Cancelar**.
+
+Una vez confirmados, los previajes son convertidos en viajes y quedan disponibles para su programación, asignación y seguimiento dentro del sistema.
+
+## Editar Previajes
+
+Desde esta ventana es posible realizar ajustes sobre los previajes previamente creados.
+
+1. Seleccione **Editar Previaje** desde los botones de acción.
+2. Actualice la información deseada en el formulario.
+3. Seleccione **Guardar cambios**.
+
+![Figura 38. Editar previaje](imagenes/IMG-29.png){#fig-editar-previaje}
+
+## Detalle de previaje
+
+Esta vista muestra la información detallada relacionada con el previaje seleccionado.
+
+![Figura 39. Detalle del previaje](imagenes/IMG-77.png){#fig-detalle-previaje}

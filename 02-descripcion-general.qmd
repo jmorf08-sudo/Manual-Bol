@@ -1,0 +1,17 @@
+## Descripción General del Sistema
+
+El sistema **BOL** es una plataforma integral que permite administrar de forma centralizada las operaciones de transporte y logística, desde la creación de un viaje hasta su cierre y liquidación final.
+
+El sistema está organizado en distintos módulos, cada uno enfocado en una etapa específica del proceso operativo:
+
+- **Requisitos de acceso**: describe el proceso de inicio de sesión al sistema.
+- **Módulo de Viajes**: permite consultar, filtrar y administrar los viajes activos, así como su documentación, servicios, gastos y facturación asociados.
+- **Módulo de Previajes**: gestiona las solicitudes de transporte antes de convertirse en viajes operativos.
+- **Módulo de Pre-programación**: permite validar y confirmar la información de los viajes antes de su asignación.
+- **Catálogos**: concentra la información base del sistema, incluyendo usuarios, clientes, proveedores, tipos de equipo, direcciones y rutas.
+- **Dashboard**: ofrece una vista ejecutiva y operativa mediante indicadores (KPIs) y gráficas de desempeño.
+- **Liquidaciones**: permite consultar los consumos de combustible y los cruces de casetas registrados por las unidades.
+- **Panel de Notificaciones**: centraliza los eventos y alertas generados por el sistema.
+- **Módulo de Configuración**: administra la seguridad de la cuenta, así como los roles y permisos de los usuarios.
+
+Cada módulo cuenta con funcionalidades específicas de búsqueda, filtrado y edición, diseñadas para facilitar la operación diaria y garantizar la trazabilidad de la información a lo largo de todo el proceso logístico.

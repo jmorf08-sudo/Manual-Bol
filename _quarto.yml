@@ -1,0 +1,61 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Manual Operativo BSL BOL"
+  author: "HMH Sistemas SA de CV"
+  language: es
+  page-navigation: true
+  search: true
+  sidebar:
+    style: docked
+    collapse-level: 1
+  page-footer:
+    left: "Manual de Usuario  BSL BOL"
+    center: "![](imagenes/logo-hmh.png){height=25px}"
+    right: "Soluciones Integrales en Transporte y Logística"
+  chapters:
+    - cover.qmd
+    - index.qmd
+    - 01-introduccion.qmd
+    - 02-descripcion-general.qmd
+    - 03-requisitos-acceso.qmd
+    - 04-modulo-viajes.qmd
+    - 05-modulo-previajes.qmd
+    - 06-modulo-preprogramacion.qmd
+    - 07-catalogos.qmd
+    - 08-dashboard.qmd
+    - 09-liquidaciones.qmd
+    - 10-panel-notificaciones.qmd
+    - 11-modulo-configuracion.qmd
+    - Anexos.qmd
+
+format:
+  typst:
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    section-numbering: "1.1"
+    lang: es
+    margin:
+      top: 2.5cm
+      bottom: 2.5cm
+      left: 2.5cm
+      right: 2.5cm
+    fontsize: 11pt
+    mainfont: "DejaVu Sans"
+
+  html:
+    theme:
+      - cosmo
+      - custom.scss
+    lang: es
+    toc: true
+    toc-depth: 3
+    toc-title: "Contenido de esta página"
+    number-sections: true
+    number-depth: 2
+    code-copy: true
+    smooth-scroll: true
+    anchor-sections: true

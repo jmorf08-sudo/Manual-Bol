@@ -1,0 +1,69 @@
+# Módulo de Configuración
+
+El Módulo de Configuración concentra las opciones de administración de la cuenta del usuario, permitiendo gestionar aspectos relacionados con la seguridad y el acceso al sistema.
+
+![Figura 86. Módulo Configuración](imagenes/IMG-66.png){#fig-modulo-configuracion}
+
+### Acceso
+
+1. Haga clic en el perfil de usuario, ubicado en la esquina superior derecha de la pantalla.
+2. Se desplegará un menú con las siguientes opciones:
+   - Configuración.
+   - Cerrar sesión.
+3. Seleccione **Configuración**, que abrirá las opciones **Roles y Permisos** y **Cambiar contraseña**.
+
+## Cambiar contraseña
+
+La opción **Cambiar contraseña** permite actualizar la contraseña de acceso al sistema.
+
+### Procedimiento
+
+1. Ingrese al menú **Configuración**.
+2. Seleccione **Cambiar contraseña**.
+3. Capture la información solicitada:
+   - **Contraseña actual**.
+   - **Nueva contraseña**.
+   - **Confirmación de la nueva contraseña**.
+4. Haga clic en **Guardar**.
+
+![Figura 87. Cambiar contraseña](imagenes/IMG-69.png){#fig-cambiar-contrasena}
+
+El sistema validará la información y confirmará el cambio cuando el proceso concluya correctamente.
+
+## Roles y Permisos
+
+Esta sección sirve para definir, estructurar y controlar los niveles de acceso de los usuarios dentro de la plataforma. Permite la creación de perfiles específicos (roles) y la asignación detallada de sus facultades operativas (permisos), tales como la gestión de reportes con IA, visualización de catálogos, descarga de archivos o control de puntos de verificación.
+
+### Consultar un perfil existente
+
+Seleccione el rol deseado en el menú desplegable **Seleccionar rol** (esquina superior izquierda). Las casillas marcadas indicarán las acciones permitidas para ese perfil.
+
+### Buscar un rol específico
+
+Ingrese una palabra clave en la barra **Buscar por categoría, nombre, acción...** para localizar rápidamente una función dentro de los bloques de permisos.
+
+### Crear un nuevo perfil de acceso
+
+Seleccione el botón **+ Nuevo Rol** ubicado en la esquina superior derecha. En la ventana emergente, ingrese el nombre y la descripción correspondientes, y seleccione **Guardar Cambios**.
+
+![Figura 88. Registro nuevo rol](imagenes/IMG-68.png){#fig-registro-nuevo-rol}
+
+### Asignar o remover accesos
+
+Marque o desmarque las casillas de verificación individuales de cada acción. Si desea otorgar o quitar todas las facultades de una categoría, marque la casilla **Seleccionar todas** del bloque correspondiente.
+
+### Eliminar un rol del sistema
+
+Seleccione el botón **Eliminar** en la esquina superior derecha si requiere borrar permanentemente el perfil seleccionado de la l
+ista.
+
+## Cerrar sesión
+
+La opción **Cerrar sesión** finaliza la sesión activa del usuario.
+
+### Procedimiento
+
+1. Haga clic sobre el perfil de usuario.
+2. Seleccione **Cerrar sesión**.
+
+El sistema cerrará la sesión y redirigirá a la pantalla de inicio de sesión.
