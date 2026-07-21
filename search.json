@@ -1,0 +1,752 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Manual Operativo BSL BOL",
+    "section": "",
+    "text": "Prefacio\nBSL BOL Operador Logístico\nSoluciones Integrales en Transporte y Logística\nBienvenido al Manual de Usuario de BSL BOL, una guía diseñada para facilitar el uso del Sistema de Gestión de Exportaciones y Rastreo Logístico.\nEn este documento se describen de manera clara y estructurada los principales módulos del sistema, incluyendo la administración de viajes, previajes, pre-programación, catálogos, dashboard, liquidaciones, notificaciones y configuración de cuenta.\nSu propósito es brindar a los usuarios la información necesaria para operar la plataforma de forma eficiente, optimizando los procesos logísticos y administrativos.\nVersión: 1.0",
+    "crumbs": [
+      "Prefacio"
+    ]
+  },
+  {
+    "objectID": "01-introduccion.html",
+    "href": "01-introduccion.html",
+    "title": "1  Introducción",
+    "section": "",
+    "text": "1.1 Objetivo del Manual\nEl presente manual tiene como objetivo proporcionar a los usuarios las instrucciones necesarias para utilizar correctamente el Sistema de Gestión de Exportaciones y Rastreo Logístico, permitiendo el monitoreo, control y seguimiento de unidades terrestres y marítimas involucradas en operaciones de comercio exterior.\nA través de este documento, el usuario encontrará las instrucciones necesarias para operar cada uno de los módulos del sistema, desde el acceso inicial hasta la gestión avanzada de viajes, catálogos, liquidaciones y reportes ejecutivos.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introducción</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduccion.html#alcance",
+    "href": "01-introduccion.html#alcance",
+    "title": "1  Introducción",
+    "section": "1.2 Alcance",
+    "text": "1.2 Alcance\nEste documento está dirigido a:\n\nOperadores logísticos.\nCoordinadores de tráfico.\nPersonal de exportaciones.\nSupervisores.\nAdministradores del sistema.\n\nEste manual permitirá a los usuarios:\n\nGestionar y dar seguimiento a los viajes asignados.\nConfirmar y programar operaciones de transporte.\nAdministrar la información de clientes, proveedores, usuarios y equipos.\nConsultar indicadores de desempeño y rentabilidad.\nRegistrar y controlar gastos, servicios y facturación asociados a cada operación.\nConfigurar los accesos y permisos del sistema conforme al rol de cada usuario.\n\nA lo largo del manual se incluyen capturas de pantalla, procedimientos paso a paso y consideraciones importantes para facilitar el aprendizaje y garantizar el uso correcto de cada funcionalidad.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introducción</span>"
+    ]
+  },
+  {
+    "objectID": "02-descripcion-general.html",
+    "href": "02-descripcion-general.html",
+    "title": "2  Descripción General del Sistema",
+    "section": "",
+    "text": "El sistema BOL es una plataforma integral que permite administrar de forma centralizada las operaciones de transporte y logística, desde la creación de un viaje hasta su cierre y liquidación final.\nEl sistema está organizado en distintos módulos, cada uno enfocado en una etapa específica del proceso operativo:\n\nRequisitos de acceso: describe el proceso de inicio de sesión al sistema.\nMódulo de Viajes: permite consultar, filtrar y administrar los viajes activos, así como su documentación, servicios, gastos y facturación asociados.\nMódulo de Previajes: gestiona las solicitudes de transporte antes de convertirse en viajes operativos.\nMódulo de Pre-programación: permite validar y confirmar la información de los viajes antes de su asignación.\nCatálogos: concentra la información base del sistema, incluyendo usuarios, clientes, proveedores, tipos de equipo, direcciones y rutas.\nDashboard: ofrece una vista ejecutiva y operativa mediante indicadores (KPIs) y gráficas de desempeño.\nLiquidaciones: permite consultar los consumos de combustible y los cruces de casetas registrados por las unidades.\nPanel de Notificaciones: centraliza los eventos y alertas generados por el sistema.\nMódulo de Configuración: administra la seguridad de la cuenta, así como los roles y permisos de los usuarios.\n\nCada módulo cuenta con funcionalidades específicas de búsqueda, filtrado y edición, diseñadas para facilitar la operación diaria y garantizar la trazabilidad de la información a lo largo de todo el proceso logístico.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Descripción General del Sistema</span>"
+    ]
+  },
+  {
+    "objectID": "03-requisitos-acceso.html",
+    "href": "03-requisitos-acceso.html",
+    "title": "3  Requisitos de acceso",
+    "section": "",
+    "text": "3.1 Inicio de Sesión",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Requisitos de acceso</span>"
+    ]
+  },
+  {
+    "objectID": "03-requisitos-acceso.html#inicio-de-sesión",
+    "href": "03-requisitos-acceso.html#inicio-de-sesión",
+    "title": "3  Requisitos de acceso",
+    "section": "",
+    "text": "Ingrese a la URL del sistema.\nCapture correo electrónico y contraseña.\nSeleccione Ingresar.\n\n\n\n\n\n\n\nFigura 3.1: Figura 1. Inicio de Sesión",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Requisitos de acceso</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html",
+    "href": "04-modulo-viajes.html",
+    "title": "4  Módulo de Viajes",
+    "section": "",
+    "text": "4.1 Viajes\nEl módulo de Viajes es la pantalla principal del sistema y se muestra automáticamente después de iniciar sesión. Desde esta sección es posible consultar, monitorear y administrar los viajes asociados al proveedor.\nAl ingresar al módulo, el sistema abre automáticamente una pestaña adicional en segundo plano que contiene la interfaz de mapa. Esta funcionalidad permite visualizar en tiempo real los trayectos y eventos relacionados con cada viaje.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#viajes",
+    "href": "04-modulo-viajes.html#viajes",
+    "title": "4  Módulo de Viajes",
+    "section": "",
+    "text": "Figura 4.1: Figura 2. Módulo de Viajes\n\n\n\n\n\n\n\n\n\n\n\nFigura 4.2: Figura 3. Vista GPS Mapa",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#búsqueda-y-filtrado-de-viajes",
+    "href": "04-modulo-viajes.html#búsqueda-y-filtrado-de-viajes",
+    "title": "4  Módulo de Viajes",
+    "section": "4.2 Búsqueda y Filtrado de Viajes",
+    "text": "4.2 Búsqueda y Filtrado de Viajes\n\n\n\n\n\n\nFigura 4.3: Figura 4. Búsqueda y filtrado de viajes\n\n\n\nLa parte superior de la pantalla cuenta con herramientas para localizar información de manera rápida:\n\nBúsqueda por número de referencia.\nFiltros por cliente.\nFiltros por origen.\nFiltros por tipo de carga.\nFiltros por año del viaje.\nConsulta de viajes finalizados.\nFiltro para visualizar únicamente viajes con rastreo GPS.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#filtros-por-estado",
+    "href": "04-modulo-viajes.html#filtros-por-estado",
+    "title": "4  Módulo de Viajes",
+    "section": "4.3 Filtros por Estado",
+    "text": "4.3 Filtros por Estado\n\n\n\n\n\n\nFigura 4.4: Figura 5. Filtros rápidos\n\n\n\nEl sistema muestra diferentes estados de viaje mediante controles identificados con un nombre y un contador. El número mostrado indica la cantidad de viajes que pertenecen a cada categoría.\nPara aplicar un filtro:\n\nSeleccione el estado deseado; puede seleccionar más de uno.\nEl sistema mostrará únicamente los viajes correspondientes a dicha categoría.\n\nPara eliminar el filtro:\n\nSeleccione nuevamente el mismo estado.\nLa lista completa de viajes volverá a mostrarse.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#lista-de-viajes",
+    "href": "04-modulo-viajes.html#lista-de-viajes",
+    "title": "4  Módulo de Viajes",
+    "section": "4.4 Lista de Viajes",
+    "text": "4.4 Lista de Viajes\nLa tabla principal muestra todos los viajes asignados al proveedor.\n\n\n\n\n\n\nFigura 4.5: Figura 6. Tabla de viajes\n\n\n\nLa información disponible incluye:\n\nReferencia BSL.\nReferencia BOL.\nReferencia del cliente.\nCliente.\nOrigen.\nDestino.\nIdentificador del contenedor.\nInformación de temperatura (cuando aplique).\nTiempo estimado de arribo.\nEstado actual del viaje.\n\n\nIndicadores de Estado\n\n\n\n\n\n\nFigura 4.6: Figura 7. Indicadores de estado\n\n\n\nLas filas pueden mostrar diferentes colores e íconos para indicar la condición del viaje.\n** Fila amarilla con ícono de advertencia**\n\nRequiere atención del usuario.\nPuede contener información pendiente o datos por validar.\n\nFila con ícono verde de verificación\n\nEl viaje no presenta observaciones.\nLa información está completa y validada.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#actualización-de-información",
+    "href": "04-modulo-viajes.html#actualización-de-información",
+    "title": "4  Módulo de Viajes",
+    "section": "4.5 Actualización de Información",
+    "text": "4.5 Actualización de Información\nPara actualizar los datos de la tabla manualmente:\n\nSeleccione el ícono de actualización ubicado junto al título de la tabla.\nEl sistema cargará nuevamente la información disponible.\n\n\nAcciones Disponibles",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#ver-en-mapa",
+    "href": "04-modulo-viajes.html#ver-en-mapa",
+    "title": "4  Módulo de Viajes",
+    "section": "4.6 Ver en mapa",
+    "text": "4.6 Ver en mapa\nPermite visualizar el recorrido y los eventos asociados al viaje dentro de la pestaña de mapa.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#más-información",
+    "href": "04-modulo-viajes.html#más-información",
+    "title": "4  Módulo de Viajes",
+    "section": "4.7 Más información",
+    "text": "4.7 Más información\nAbre la vista detallada del viaje con toda la información relacionada.\n\n\n\n\n\n\nFigura 4.7: Figura 8. Vista detalle del viaje\n\n\n\nDentro de los detalles del viaje es posible visualizar toda la información relacionada, así como las diferentes cargas que tiene ese viaje, en caso de que aplique.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#descargar-ci",
+    "href": "04-modulo-viajes.html#descargar-ci",
+    "title": "4  Módulo de Viajes",
+    "section": "4.8 Descargar CI",
+    "text": "4.8 Descargar CI\nAl seleccionar esta opción se descargará un archivo PDF correspondiente a la carta de instrucciones, donde se detallan los datos de identificación del viaje: su punto de carga, la descripción de la carga, la ruta del viaje, así como su origen y destino.\n\n\n\n\n\n\nFigura 4.8: Figura 9. Carta de instrucciones",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#previaje",
+    "href": "04-modulo-viajes.html#previaje",
+    "title": "4  Módulo de Viajes",
+    "section": "4.9 Previaje",
+    "text": "4.9 Previaje\nAl seleccionar esta opción se abrirá un modal con toda la información correspondiente al previaje.\n\n\n\n\n\n\nFigura 4.9: Figura 10. Previaje",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#editar-remolque",
+    "href": "04-modulo-viajes.html#editar-remolque",
+    "title": "4  Módulo de Viajes",
+    "section": "4.10 Editar remolque",
+    "text": "4.10 Editar remolque\nAl hacer clic en esta opción se abrirá un modal donde es posible actualizar la información de la carga, siempre que el viaje no esté en tránsito.\n\n\n\n\n\n\nFigura 4.10: Figura 11. Editar Remolque",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#copiar-información-de-carga",
+    "href": "04-modulo-viajes.html#copiar-información-de-carga",
+    "title": "4  Módulo de Viajes",
+    "section": "4.11 Copiar información de carga",
+    "text": "4.11 Copiar información de carga\nAl hacer clic en esta opción se copiará en el portapapeles toda la información de la carga.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#ver-transiciones",
+    "href": "04-modulo-viajes.html#ver-transiciones",
+    "title": "4  Módulo de Viajes",
+    "section": "4.12 Ver transiciones",
+    "text": "4.12 Ver transiciones\nEs posible revisar las transiciones del viaje desde la opción Ver transiciones del apartado Estado. Al hacer clic en Transiciones se desplegará una pestaña con todos los cambios de estado de este viaje.\n\n\n\n\n\n\nFigura 4.11: Figura 12. Transiciones\n\n\n\nAl mismo tiempo, en el mapa también pueden visualizarse junto con el trazo entre los puntos que recorrerá el viaje.\n\n\n\n\n\n\nFigura 4.12: Figura 13. Mapa Transiciones",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#documentación",
+    "href": "04-modulo-viajes.html#documentación",
+    "title": "4  Módulo de Viajes",
+    "section": "4.13 Documentación",
+    "text": "4.13 Documentación\nIngrese a la pestaña Documentación para consultar, agregar y descargar los documentos asociados a la carga. En esta sección podrá visualizar el tipo de documento, la fecha de registro, el responsable y la visibilidad asignada.\n\n\n\n\n\n\nFigura 4.13: Figura 14. Documentación",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#agregar-documento",
+    "href": "04-modulo-viajes.html#agregar-documento",
+    "title": "4  Módulo de Viajes",
+    "section": "4.14 Agregar documento",
+    "text": "4.14 Agregar documento\n\nIngrese al detalle de la carga y seleccione la pestaña Documentación.\nHaga clic en el botón + Agregar documento.\n\n\n\n\n\n\n\nFigura 4.14: Figura 15. Agregar documento\n\n\n\n\nEn la ventana emergente, seleccione el tipo de documento que desea registrar.\nHaga clic en el área Subir documento para seleccionar el archivo desde su equipo.\nUna vez cargado el archivo, presione el botón Agregar documento para guardar la información.\n\nEl documento quedará registrado en la sección Documentación, donde podrá consultarse junto con su fecha de carga, usuario responsable y la visibilidad asignada para cada tipo de usuario.\nEn caso de no desear realizar la carga, haga clic en Cancelar o cierre la ventana mediante el ícono X, sin que se registren cambios.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#servicios",
+    "href": "04-modulo-viajes.html#servicios",
+    "title": "4  Módulo de Viajes",
+    "section": "4.15 Servicios",
+    "text": "4.15 Servicios\nIngrese a la pestaña Servicios para registrar y consultar los servicios adicionales relacionados con la carga. Desde esta sección podrá agregar nuevos servicios, adjuntar evidencias y consultar el costo acumulado.\n\n\n\n\n\n\nFigura 4.15: Figura 16. Servicios",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#agregar-servicio",
+    "href": "04-modulo-viajes.html#agregar-servicio",
+    "title": "4  Módulo de Viajes",
+    "section": "4.16 Agregar servicio",
+    "text": "4.16 Agregar servicio\n\nIngrese al detalle de la carga, seleccione la pestaña Servicios y haga clic en Agregar servicio.\nEn la ventana que se muestra, seleccione el tipo de servicio del catálogo disponible, indique la fecha de realización y capture el precio correspondiente.\nSi es necesario, adjunte uno o varios archivos como evidencia del servicio realizado.\nSeleccione el proveedor que prestó el servicio y, una vez verificada la información, haga clic en Agregar para registrar el servicio.\n\nEl sistema incorporará el nuevo registro al listado de servicios y actualizará el monto acumulado de esta sección.\nSi no desea guardar la información, haga clic en Cancelar para cerrar la ventana sin registrar cambios.\n\n\n\n\n\n\nFigura 4.16: Figura 17. Agregar Servicio",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#gastos",
+    "href": "04-modulo-viajes.html#gastos",
+    "title": "4  Módulo de Viajes",
+    "section": "4.17 Gastos",
+    "text": "4.17 Gastos\nIngrese a la pestaña Gastos para registrar y consultar los gastos generados durante la operación de la carga. Es posible capturar el tipo de gasto, la fecha de realización, adjuntar comprobantes y agregar comentarios internos.\n\n\n\n\n\n\nFigura 4.17: Figura 18. Gastos",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#agregar-gasto",
+    "href": "04-modulo-viajes.html#agregar-gasto",
+    "title": "4  Módulo de Viajes",
+    "section": "4.18 Agregar gasto",
+    "text": "4.18 Agregar gasto\n\nIngrese al detalle de la carga, seleccione la pestaña Gastos y haga clic en Agregar gasto.\nSeleccione el tipo de gasto, capture la fecha de realización y adjunte los archivos de comprobación, si corresponde.\nDe manera opcional, agregue un comentario interno para proporcionar información adicional sobre el gasto.\nHaga clic en Agregar para registrar el gasto.\n\nSi no desea guardar los cambios, seleccione Cancelar.\n\n\n\n\n\n\nFigura 4.18: Figura 19. Agregar gastos",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#facturas",
+    "href": "04-modulo-viajes.html#facturas",
+    "title": "4  Módulo de Viajes",
+    "section": "4.19 Facturas",
+    "text": "4.19 Facturas\n\n\n\n\n\n\nFigura 4.19: Figura 20. Facturas\n\n\n\nIngrese a la pestaña Facturas para consultar las facturas vinculadas a la carga. Desde esta sección podrá visualizar la información registrada y descargar los documentos cuando se encuentren disponibles.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#historial",
+    "href": "04-modulo-viajes.html#historial",
+    "title": "4  Módulo de Viajes",
+    "section": "4.20 Historial",
+    "text": "4.20 Historial\nPara consultar el historial de un viaje, ingrese al detalle del viaje y seleccione la pestaña Historial.\n\n\n\n\n\n\nFigura 4.20: Figura 21. Historial\n\n\n\nEn esta sección podrá visualizar el registro de todas las acciones y modificaciones realizadas sobre el viaje desde su creación. Cada registro muestra el usuario responsable, la fecha y hora en que se realizó la acción y el tipo de modificación efectuada.\nAl desplegar un registro, el sistema mostrará el detalle de los cambios realizados, indicando el valor anterior y el valor actualizado de la información modificada. Entre los cambios que pueden consultarse se encuentran la actualización de la temperatura requerida, la fecha y hora de carga, la fecha estimada de entrega, el estado del viaje, la asignación de cargas y cualquier otra modificación registrada durante la operación.\nUtilice esta sección para dar seguimiento a las actualizaciones del viaje, validar quién realizó cada cambio y consultar la trazabilidad completa de la información registrada en el sistema.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#puntos-de-control",
+    "href": "04-modulo-viajes.html#puntos-de-control",
+    "title": "4  Módulo de Viajes",
+    "section": "4.21 Puntos de control",
+    "text": "4.21 Puntos de control\nIngrese a la pestaña Puntos de control para consultar el seguimiento de la carga durante su recorrido. Aquí podrá visualizar los eventos registrados y el avance de la operación conforme se actualiza el viaje.\n\n\n\n\n\n\nFigura 4.21: Figura 22. Puntos de control",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#agregar-punto-de-control",
+    "href": "04-modulo-viajes.html#agregar-punto-de-control",
+    "title": "4  Módulo de Viajes",
+    "section": "4.22 Agregar punto de control",
+    "text": "4.22 Agregar punto de control\n\nSeleccione Agregar puntos de control. Se abrirá una pestaña donde deberá ingresar la dirección y el sentido (Entrada o Salida).\n\n\n\n\n\n\n\nFigura 4.22: Figura 23. Agregar puntos de control\n\n\n\n\nSeleccione la acción correspondiente: Punto de control alcanzado, Transición en Carga, Transición en tránsito, Transición en Destino, Transición a Conciliado, entre otras.\nSeleccione Agregar y el registro se mostrará en la tabla.\n\nPara eliminar un registro de punto de control, seleccione el ícono de bote de basura ubicado al final de cada registro.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#descargar-reporte-de-viaje",
+    "href": "04-modulo-viajes.html#descargar-reporte-de-viaje",
+    "title": "4  Módulo de Viajes",
+    "section": "4.23 Descargar reporte de viaje",
+    "text": "4.23 Descargar reporte de viaje\nEn la sección de estadísticas y detalles de carga podrá descargar un reporte del viaje con toda la información relevante del mismo.\nSeleccione Descargar reporte; el sistema abrirá otra ventana del navegador con el reporte en PDF, donde podrá descargarlo o imprimirlo.\n\n\n\n\n\n\nFigura 4.23: Figura 24. Reporte de Viaje",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#crear-viaje",
+    "href": "04-modulo-viajes.html#crear-viaje",
+    "title": "4  Módulo de Viajes",
+    "section": "4.24 Crear Viaje",
+    "text": "4.24 Crear Viaje\n\n\n\n\n\n\nFigura 4.24: Figura 25. Crear Viaje\n\n\n\n\nSeleccione Crear.\nSeleccione Crear viaje.\nCapture los siguientes datos:\n\nTipo de viaje (Exportación, Nacional o Aduana).\nReferencia BSL.\nETA.\nOrigen.\nFecha de carga.\nPedimento.\nDestino.\nRuta.\nCliente.\nPeso de la mercancía.\nNúmero de bultos.\nContenedor(es).\nTipo de carga.\nTemperatura (si aplica).\nReferencia del cliente.\nDescripción de la mercancía.\nRequerimientos de transporte.\n\nSi el origen o destino no existe, seleccione Agregar Origen o Agregar Destino para registrarlo.\nSeleccione Crear Viaje para guardar el registro.\n\n\n\n\n\n\n\nFigura 4.25: Figura 26. Crear viaje\n\n\n\n\nCampos Obligatorios\n\n\n\nCampo\nObligatorio\n\n\n\n\nTipo de viaje\nSí\n\n\nOrigen\nSí\n\n\nDestino\nSí\n\n\nCliente\nSí\n\n\nTipo de carga\nSí\n\n\nFecha de carga\nSí\n\n\n\nNota: los campos ETA, Pedimento, Temperatura, Referencia BSL, Referencia del cliente y Requerimientos de transporte son opcionales y dependerán de la operación a realizar.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#crear-referencia",
+    "href": "04-modulo-viajes.html#crear-referencia",
+    "title": "4  Módulo de Viajes",
+    "section": "4.25 Crear Referencia",
+    "text": "4.25 Crear Referencia\n\n\n\n\n\n\nFigura 4.26: Figura 27. Crear Referencia\n\n\n\n\nSeleccione Crear Referencia.\nCapture los siguientes datos:\n\nCliente.\nReferencia BSL.\nTipo de servicio.\nFecha de realización.\nProveedor.\nComentario interno (opcional).\n\nVerifique el costo y precio calculados o asignados para el servicio.\nSeleccione Crear para guardar el registro.\n\n\n\n\n\n\n\nFigura 4.27: Figura 28. Crear referencia",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#vista-gps",
+    "href": "04-modulo-viajes.html#vista-gps",
+    "title": "4  Módulo de Viajes",
+    "section": "4.26 Vista GPS",
+    "text": "4.26 Vista GPS\n\n\n\n\n\n\nFigura 4.28: Figura 29. Vista GPS\n\n\n\nLa Vista GPS permite monitorear en tiempo real las unidades asociadas a los viajes registrados en el sistema. Desde esta pantalla es posible consultar el estado de conexión del dispositivo GPS, la ubicación reportada, la temperatura de la carga y la última actualización recibida.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#acceso-a-la-vista-gps",
+    "href": "04-modulo-viajes.html#acceso-a-la-vista-gps",
+    "title": "4  Módulo de Viajes",
+    "section": "4.27 Acceso a la Vista GPS",
+    "text": "4.27 Acceso a la Vista GPS\n\nIngrese al módulo Viajes.\nSeleccione la opción Vista GPS.\nEl sistema mostrará el listado de viajes con información de rastreo y monitoreo.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#información-mostrada",
+    "href": "04-modulo-viajes.html#información-mostrada",
+    "title": "4  Módulo de Viajes",
+    "section": "4.28 Información mostrada",
+    "text": "4.28 Información mostrada\nPara cada viaje, la vista presenta los siguientes datos:\n\nSemáforo: indica el estado de comunicación del GPS.\nReferencia BSL/BOL: identificador del viaje o embarque.\nProveedor: empresa responsable del servicio de transporte.\nEquipo: unidad y remolque asociados al viaje.\nÚltima actualización: fecha y hora de la última información recibida desde el GPS.\nTemperatura: temperatura reportada por el dispositivo, así como la temperatura requerida para la carga.\nUbicación: última ubicación reportada por la unidad.\nMapa: permite visualizar la posición de la unidad en el mapa.\n\n\nSimbología\n\n\n\n\n\n\n\nEstado\nDescripción\n\n\n\n\n🔴 Desconectado\nEl sistema no recibe información del dispositivo GPS.\n\n\n🟠 Alerta de señal\nLa comunicación con el GPS presenta incidencias o retrasos.\n\n\n🟢 En línea\nEl GPS está transmitiendo información correctamente.\n\n\n\n\n\nFuncionalidades disponibles\n\nBuscar por referencia: permite localizar rápidamente un viaje mediante su referencia BSL o BOL.\nFiltros: permite aplicar criterios de búsqueda para reducir los resultados mostrados.\nVista GPS: activa o desactiva la visualización de información relacionada con rastreo GPS.\nMapa: muestra la ubicación geográfica de la unidad seleccionada.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#consulta-de-ubicación",
+    "href": "04-modulo-viajes.html#consulta-de-ubicación",
+    "title": "4  Módulo de Viajes",
+    "section": "4.29 Consulta de ubicación",
+    "text": "4.29 Consulta de ubicación\n\nLocalice el viaje deseado en el listado.\nVerifique el estado del GPS mediante el semáforo.\nRevise la última ubicación reportada y la fecha de actualización.\nSeleccione el botón Mapa para visualizar la ubicación exacta de la unidad.\n\n\n\n\n\n\n\nFigura 4.29: Figura 30. Vista GPS\n\n\n\nLa Vista GPS permite conocer el estado operativo de las unidades, verificar su ubicación actual y monitorear variables de seguimiento como la temperatura y la comunicación con los dispositivos GPS asociados al viaje.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "04-modulo-viajes.html#unir-en-full",
+    "href": "04-modulo-viajes.html#unir-en-full",
+    "title": "4  Módulo de Viajes",
+    "section": "4.30 Unir en Full",
+    "text": "4.30 Unir en Full\nLa opción Unir en Full permite agrupar dos o más cargas compatibles en un mismo viaje, con el fin de optimizar el uso de la unidad de transporte y reducir costos operativos. Al realizar esta acción, las cargas seleccionadas se administran dentro de un solo viaje, compartiendo el mismo recorrido y seguimiento, siempre que cumplan con los criterios operativos establecidos.\nEsta funcionalidad se utiliza cuando varias cargas pueden transportarse juntas sin afectar la operación o las condiciones requeridas para su traslado.\n\nSeleccione Unir en Full.\n\n\n\n\n\n\n\nFigura 4.30: Figura 31. Unir en Full\n\n\n\n\nSeleccione los viajes que desea consolidar marcando la casilla de verificación correspondiente.\n\n\n\n\n\n\n\nFigura 4.31: Figura 32. Unir en Full\n\n\n\n\nSeleccione Unir Seleccionados.\n\n\n\n\n\n\n\nFigura 4.32: Figura 33. Unir en Full seleccionados\n\n\n\n\nVerifique la información de los viajes seleccionados.\n\n\n\n\n\n\n\nFigura 4.33: Figura 34. Unir en Full (detalles)\n\n\n\n\nSi es necesario, seleccione Cancelar para excluir algún viaje de la consolidación.\nSeleccione Unir en Full para confirmar la consolidación de los viajes.\n\n\nConsideraciones\n\nEs posible seleccionar uno o varios viajes para realizar la consolidación.\nAntes de confirmar la unión, el sistema muestra un resumen con la información de cada viaje seleccionado.\nSi se desea abandonar el proceso sin realizar cambios, seleccione Cancelar y Cancelar consolidación. Los viajes seleccionados quedan consolidados en un viaje Full, permitiendo administrarlos y darles seguimiento como una sola operación logística.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Módulo de Viajes</span>"
+    ]
+  },
+  {
+    "objectID": "05-modulo-previajes.html",
+    "href": "05-modulo-previajes.html",
+    "title": "5  Módulo de Previajes",
+    "section": "",
+    "text": "5.1 Funciones principales\nEl módulo Previajes se utiliza para recibir, revisar y preparar solicitudes de transporte antes de convertirlas en viajes operativos.\nAquí se muestran las referencias enviadas por el cliente o capturadas previamente, con información como cliente, mercancía, origen, destino y fecha estimada. Antes de que un viaje pueda ser programado y asignado a una unidad, debe pasar por este proceso de validación.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Módulo de Previajes</span>"
+    ]
+  },
+  {
+    "objectID": "05-modulo-previajes.html#funciones-principales",
+    "href": "05-modulo-previajes.html#funciones-principales",
+    "title": "5  Módulo de Previajes",
+    "section": "",
+    "text": "Revisar la información recibida antes de crear el viaje definitivo.\nValidar cliente, origen, destino y mercancía.\nCompletar datos faltantes como pedimento, ruta o fecha de carga.\nConfirmar uno o varios registros para convertirlos en viajes.\nEvitar errores antes de la programación y asignación operativa.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Módulo de Previajes</span>"
+    ]
+  },
+  {
+    "objectID": "05-modulo-previajes.html#confirmar-previajes",
+    "href": "05-modulo-previajes.html#confirmar-previajes",
+    "title": "5  Módulo de Previajes",
+    "section": "5.2 Confirmar Previajes",
+    "text": "5.2 Confirmar Previajes\n\n\n\n\n\n\nFigura 5.2: Figura 36. Confirmar previaje\n\n\n\n\nIngrese al módulo Previajes.\nLocalice los previajes que desea confirmar utilizando la barra de búsqueda o los filtros disponibles.\nSeleccione uno o varios previajes marcando la casilla de verificación correspondiente.\nSeleccione Confirmar Seleccionados.\nPara cada previaje seleccionado, revise y complete la información del viaje:\n\nTipo de viaje.\nReferencia BSL.\nETA.\nOrigen.\nFecha de carga.\nPedimento (si aplica).\nDestino.\nRuta.\nCliente.\nInformación de la mercancía (peso, contenedor, tipo de carga, referencia del cliente y descripción).\nRequerimientos de transporte (si aplica).\n\nSi el cliente no existe en el catálogo, seleccione Crear este Cliente para registrarlo.\nSeleccione Confirmar Viaje y Continuar para guardar el viaje y continuar con el siguiente previaje.\n\n\n\n\n\n\n\nFigura 5.3: Figura 37. Confirmar previajes\n\n\n\n\nRepita el proceso hasta confirmar todos los previajes seleccionados.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Módulo de Previajes</span>"
+    ]
+  },
+  {
+    "objectID": "05-modulo-previajes.html#consideraciones",
+    "href": "05-modulo-previajes.html#consideraciones",
+    "title": "5  Módulo de Previajes",
+    "section": "5.3 Consideraciones",
+    "text": "5.3 Consideraciones\n\nEs posible confirmar uno o varios previajes en una misma operación.\nEl sistema indica el progreso del proceso mediante un contador (por ejemplo: Viaje 1 de 2).\nSi un previaje no debe confirmarse en ese momento, seleccione Omitir para continuar con el siguiente.\nPara cancelar el proceso sin guardar cambios, seleccione Cancelar.\n\nUna vez confirmados, los previajes son convertidos en viajes y quedan disponibles para su programación, asignación y seguimiento dentro del sistema.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Módulo de Previajes</span>"
+    ]
+  },
+  {
+    "objectID": "05-modulo-previajes.html#editar-previajes",
+    "href": "05-modulo-previajes.html#editar-previajes",
+    "title": "5  Módulo de Previajes",
+    "section": "5.4 Editar Previajes",
+    "text": "5.4 Editar Previajes\nDesde esta ventana es posible realizar ajustes sobre los previajes previamente creados.\n\nSeleccione Editar Previaje desde los botones de acción.\nActualice la información deseada en el formulario.\nSeleccione Guardar cambios.\n\n\n\n\n\n\n\nFigura 5.4: Figura 38. Editar previaje",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Módulo de Previajes</span>"
+    ]
+  },
+  {
+    "objectID": "05-modulo-previajes.html#detalle-de-previaje",
+    "href": "05-modulo-previajes.html#detalle-de-previaje",
+    "title": "5  Módulo de Previajes",
+    "section": "5.5 Detalle de previaje",
+    "text": "5.5 Detalle de previaje\nEsta vista muestra la información detallada relacionada con el previaje seleccionado.\n\n\n\n\n\n\nFigura 5.5: Figura 39. Detalle del previaje",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Módulo de Previajes</span>"
+    ]
+  },
+  {
+    "objectID": "06-modulo-preprogramacion.html",
+    "href": "06-modulo-preprogramacion.html",
+    "title": "6  Módulo de Pre-programación",
+    "section": "",
+    "text": "El módulo Pre-programación permite registrar y complementar la información necesaria de uno o varios viajes antes de que sean programados y asignados para su ejecución.\nEn este módulo el usuario puede consultar los viajes pendientes, validar la información proporcionada por el cliente y completar los datos requeridos para continuar con el proceso logístico.\n\nIngrese al sistema BOL.\nEn el menú principal, seleccione el módulo Viajes.\nHaga clic en la opción Pre-programación.\n\nEl sistema mostrará el listado de todos los viajes pendientes de pre-programación.\n\n\n\n\n\n\nFigura 6.1: Figura 40. Pre-programación\n\n\n\n\nConfirmar uno o varios viajes\n\nLocalice el viaje que desea confirmar.\nMarque la casilla de selección ubicada a la izquierda del registro (es posible seleccionar uno o varios viajes al mismo tiempo).\nHaga clic en el botón Confirmar seleccionados, ubicado en la parte superior de la pantalla.\n\nEl sistema abrirá la ventana Confirmar múltiples viajes. Si se seleccionó más de un viaje, en la parte superior derecha se mostrará el indicador Viaje X de Y, indicando el avance del proceso.\n\n\n\n\n\n\nFigura 6.2: Figura 41. Confirmar viaje\n\n\n\n\n\nCaptura de la información del viaje\n\nTipo de viaje\n\nVerifique que el tipo de viaje mostrado sea el correcto.\nEn caso de estar habilitado, seleccione el tipo de viaje correspondiente desde la lista desplegable.\n\n\n\nReferencia BSL\nVerifique la referencia BSL asignada al viaje. Este campo es informativo y no requiere captura.\n\n\nETA\n\nRevise la fecha estimada de llegada (ETA).\nSi el campo está habilitado, seleccione la fecha correspondiente utilizando el calendario.\n\n\n\nOrigen\n\nHaga clic en el campo Origen.\nSeleccione una ubicación existente o capture una nueva.\nSi es necesario consultar la ubicación, haga clic en Mapa.\nSi el viaje cuenta con más de un punto de carga, haga clic en Agregar origen para registrar un origen adicional.\n\n\n\nFecha de carga\n\nHaga clic sobre el campo Fecha de carga.\nSeleccione la fecha correspondiente utilizando el calendario.\n\n\n\nPedimento\nCapture el número de pedimento cuando el viaje corresponda a una operación aduanal.\n\n\n¿Es para BOL?\n\nActive el interruptor cuando el viaje corresponda a una operación de BOL.\nDéjelo desactivado cuando no aplique.\n\n\n\n\nInformación del destino\nDestino\n\nHaga clic en el campo Destino.\nSeleccione el destino correspondiente.\nPara visualizar la ubicación, haga clic en Mapa.\nSi el viaje requiere más de un punto de entrega, haga clic en Agregar destino.\n\nRuta\n\nVerifique la ruta mostrada por el sistema.\nEn caso de estar habilitada la edición, seleccione la ruta correspondiente.\n\n\n\nInformación del cliente\n\nVerifique que el nombre del cliente sea correcto.\nConfirme que el RFC corresponda al cliente del viaje.\n\nNota: estos campos normalmente son informativos y se llenan automáticamente.\n\n\nInformación de la mercancía\nVerifique la información registrada para la carga:\n\nPeso.\nNúmero de bultos.\nContenedor.\nTipo de carga.\nTemperatura (cuando aplique).\nReferencia del cliente.\nDescripción de la mercancía.\n\nEn caso de que algún campo permita edición, capture la información correspondiente.\n\n\nRequerimientos de transporte\n\nLocalice el apartado Requerimientos de transporte.\nRegistre las observaciones o necesidades especiales del viaje, cuando existan.\n\nEjemplos:\n\nUnidad refrigerada.\nCustodia.\nManiobras especiales.\nMaterial peligroso.\n\n\n\nConfirmar el viaje\nUna vez validada toda la información, haga clic en Confirmar viaje y continuar.\n\nEl sistema guardará la información capturada.\nSi existen más viajes seleccionados, abrirá automáticamente el siguiente registro.\nSi era el último viaje, finalizará el proceso y regresará al listado de pre-programación.\n\nSi no desea confirmar el viaje en ese momento, haga clic en Omitir. El sistema dejará pendiente el viaje actual y abrirá el siguiente viaje seleccionado.\nSi desea salir sin guardar la información, haga clic en Cancelar.\n\nFiltros\n\n\n\n\n\n\nFigura 6.3: Figura 42. Filtros pre-programación\n\n\n\n\nHaga clic en Filtros.\nCapture los criterios de búsqueda deseados (Cliente, Tipo de Carga, Aduana, Destino).\nAplique los filtros.\n\nEl sistema mostrará únicamente los viajes que cumplan con los criterios seleccionados.\n\n\nColumnas\n\nHaga clic en Columnas.\nSeleccione las columnas que desea mostrar u ocultar.\n\n\n\n\n\n\n\nFigura 6.4: Figura 43. Columnas pre-programación\n\n\n\nLa tabla actualizará la información visible conforme a la selección realizada.\n\n\n\nAcciones por registro\nCada viaje cuenta con acciones individuales disponibles desde la última columna de la tabla. Dependiendo de los permisos del usuario, es posible:\n\nConsultar la información del viaje.\nConfirmar el viaje de forma individual.\nCancelar o eliminar el registro.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Módulo de Pre-programación</span>"
+    ]
+  },
+  {
+    "objectID": "07-catalogos.html",
+    "href": "07-catalogos.html",
+    "title": "7  Catálogos",
+    "section": "",
+    "text": "7.1 Usuarios\nEl módulo Catálogos permite administrar la información base utilizada por el sistema para la operación diaria. Desde esta sección es posible crear, consultar y mantener actualizados los registros que posteriormente serán utilizados durante la creación y gestión de los viajes.\nLos catálogos disponibles son:\nEl catálogo de Usuarios permite administrar las cuentas de acceso al sistema, asignando un rol a cada usuario para definir los permisos y funcionalidades disponibles.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Catálogos</span>"
+    ]
+  },
+  {
+    "objectID": "07-catalogos.html#usuarios",
+    "href": "07-catalogos.html#usuarios",
+    "title": "7  Catálogos",
+    "section": "",
+    "text": "Figura 7.2: Figura 45. Usuarios\n\n\n\n\nCrear Usuario\n\nIngrese al módulo Catálogos y seleccione la pestaña Usuarios.\nSeleccione Nuevo Usuario.\nCapture la siguiente información:\n\nNombre.\nRol.\nCorreo electrónico.\nContraseña.\nConfirmación de contraseña.\n\nSeleccione Crear Usuario para guardar el registro.\n\n\n\n\n\n\n\nFigura 7.3: Figura 46. Nuevo usuario\n\n\n\n\n\nFuncionalidades disponibles\n\nBuscar usuario: permite localizar un usuario por nombre mediante la barra de búsqueda.\nFiltros: permite aplicar criterios para localizar usuarios específicos.\n\n\n\n\n\n\n\nFigura 7.4: Figura 47. Filtro usuarios\n\n\n\n\nInformación del usuario: al seleccionar un usuario, el sistema muestra sus datos generales, como nombre, correo electrónico y rol.\n\n\n\n\n\n\n\nFigura 7.5: Figura 48. Información del usuario\n\n\n\n\nEstado del usuario: permite identificar si el usuario se encuentra Activo o Inactivo.\n\n\n\n\n\n\n\nFigura 7.6: Figura 49. Estado del usuario",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Catálogos</span>"
+    ]
+  },
+  {
+    "objectID": "07-catalogos.html#clientes",
+    "href": "07-catalogos.html#clientes",
+    "title": "7  Catálogos",
+    "section": "7.2 Clientes",
+    "text": "7.2 Clientes\nEl catálogo de Clientes permite administrar la información de las empresas que contratan los servicios de transporte. Los clientes registrados podrán ser seleccionados durante la creación de previajes, viajes y demás procesos operativos del sistema.\n\n\n\n\n\n\nFigura 7.7: Figura 50. Clientes\n\n\n\n\nFuncionalidades disponibles\n\nConsultar el listado de clientes registrados.\nBuscar clientes por nombre, dirección o referencia mediante la barra de búsqueda.\nAplicar filtros para localizar clientes específicos.\nRegistrar un nuevo cliente mediante la opción Nuevo Cliente.\nConsultar la información general del cliente seleccionado.\nGenerar el Reporte de Movimientos del cliente.\nMostrar u ocultar los previajes asociados al cliente mediante la opción Ocultar previajes de cliente.\n\n\n\nInformación del cliente\n\n\n\n\n\n\nFigura 7.8: Figura 51. Información del cliente\n\n\n\nAl seleccionar un cliente, el sistema muestra la siguiente información:\n\nNombre comercial.\nDirección fiscal o principal.\nRFC.\nCorreo electrónico.\nTipo de precio.\nContactos asociados.\n\n\n\nCrear Cliente\n\nIngrese al módulo Catálogos y seleccione la pestaña Clientes.\nSeleccione Nuevo Cliente.\nCapture la siguiente información:\n\nNombre.\nRFC.\nCorreo de facturación.\nRégimen fiscal.\nDirección de facturación.\nCódigo postal.\n\nSi desea que los previajes del cliente no sean visibles, active la opción Ocultar pre-viajes de cliente.\nSeleccione Crear Cliente para guardar el registro.\n\n\n\n\n\n\n\nFigura 7.9: Figura 52. Nuevo cliente",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Catálogos</span>"
+    ]
+  },
+  {
+    "objectID": "07-catalogos.html#proveedores",
+    "href": "07-catalogos.html#proveedores",
+    "title": "7  Catálogos",
+    "section": "7.3 Proveedores",
+    "text": "7.3 Proveedores\nEl catálogo de Proveedores permite administrar la información de las empresas proveedoras que participan en la operación logística dentro del sistema BOL. Los proveedores registrados podrán utilizarse durante la asignación de viajes, administración de operadores, equipos y demás procesos operativos del sistema.\n\n\n\n\n\n\nFigura 7.10: Figura 53. Proveedores\n\n\n\n\nFuncionalidades disponibles\n\nConsultar el listado de proveedores registrados.\nBuscar proveedores por nombre mediante la barra de búsqueda.\nAplicar filtros para localizar proveedores específicos.\nRegistrar un nuevo proveedor mediante la opción Nuevo Proveedor.\nConsultar la información general del proveedor seleccionado.\nRegistrar nuevos contactos asociados al proveedor mediante la opción Nuevo Contacto.\nGenerar el Reporte de Movimientos del proveedor.\nConsultar información adicional del proveedor mediante la opción Ver más.\n\n\n\nInformación del proveedor\n\n\n\n\n\n\nFigura 7.11: Figura 54. Información del proveedor\n\n\n\nAl seleccionar un proveedor, el sistema muestra la siguiente información:\n\nNombre: nombre del proveedor registrado.\nGiro: tipo de servicio que proporciona el proveedor.\nUsuario: usuario asociado al proveedor dentro del sistema.\nNúmero de operadores: cantidad de operadores registrados para el proveedor.\nNúmero de equipos: cantidad de unidades o equipos asociados al proveedor.\nContactos: contactos registrados para el proveedor.\n\n\n\nMás detalles del proveedor\n\n\n\n\n\n\nFigura 7.12: Figura 55. Información del proveedor (Ver más)\n\n\n\nEsta sección permite consultar y gestionar el expediente digital, el estatus operativo y el rendimiento comercial de un proveedor de transporte específico. Permite monitorear sus costos, viajes asignados, tipos de unidades que maneja, incidencias registradas y su tabulador de precios acordado.\n\n\nGeneral\nPara ver las diferentes categorías del proveedor, seleccione las pestañas General, Operadores o Equipos en la esquina superior derecha para alternar entre sus datos globales, su personal o sus vehículos.\n\n\n\n\n\n\nFigura 7.13: Figura 56. Información del proveedor (detalles-general)\n\n\n\n\nPara actualizar el expediente o contacto del proveedor: seleccione el botón Editar Información (esquina superior izquierda) para modificar datos como teléfono, placas o tipo de servicio.\nPara filtrar el historial por fechas: seleccione la opción Año o Mes/Año en la parte superior central para actualizar las métricas de viajes y la gráfica de incidencias según el período que necesite revisar.\nPara buscar tarifas específicas del proveedor: seleccione el botón Filtros sobre el Tabulador de precios para buscar por tipo de unidad, ruta o vigencia del contrato.\nPara descargar las tarifas acordadas con este proveedor: seleccione el botón Exportar Datos para descargar el tabulador de precios en un formato externo.\n\n\n\nOperadores\nEsta pestaña permite gestionar de forma individual a los choferes asignados por el proveedor. Permite revisar su documentación oficial (CURP, RFC, licencia y su vencimiento), verificar sus credenciales de acceso al sistema, controlar su estatus (activo, deshabilitado o dado de baja) y monitorear sus estadísticas de rendimiento y gráficas de incidencias.\n\nPara buscar y seleccionar un chofer: escriba el nombre en la barra Buscar (columna izquierda) o utilice el botón de ordenar, y seleccione la tarjeta del operador en el listado para cargar todo su perfil.\nPara agregar un nuevo conductor al proveedor: seleccione el botón azul con el símbolo + ubicado junto al buscador de la izquierda.\nPara modificar los datos personales o documentos del chofer: seleccione el botón Editar en la esquina superior derecha para actualizar el teléfono, CURP, RFC o tipo de licencia.\nPara consultar digitalmente el documento de manejo: seleccione el botón Ver Licencia ubicado debajo de los datos del tipo de licencia.\nPara pausar o remover al conductor del sistema: seleccione el botón Deshabilitar para suspender temporalmente su cuenta de usuario, o Eliminar si el operador ya no colabora con el proveedor.\nPara cambiar el período de tiempo de las estadísticas e incidencias: seleccione la opción Año o Mes/Año en la esquina inferior derecha, e ingrese o seleccione el año correspondiente en el campo numérico o calendario (por ejemplo, 2026).\n\n\nEquipos\n\n\n\n\n\n\nFigura 7.14: Figura 57. Información del proveedor (detalles-equipos)\n\n\n\nEsta pestaña permite registrar y supervisar de forma individual las unidades de transporte (cajas refrigeradas, tractocamiones, plataformas, etc.) asignadas por el proveedor. Permite verificar las especificaciones técnicas del vehículo (capacidad, ejes, placas), validar los datos del seguro (póliza y vencimiento), controlar su disponibilidad operativa y monitorear su historial de rendimiento e incidencias.\n\nPara buscar y seleccionar un vehículo: escriba el nombre o placa en la barra Buscar (columna izquierda) o utilice el botón de ordenar, y seleccione la tarjeta del vehículo en el listado para desplegar su ficha técnica.\nPara registrar una nueva unidad al proveedor: seleccione el botón azul con el símbolo + ubicado junto al buscador de la izquierda.\nPara modificar los datos o póliza del vehículo: seleccione el botón Editar en la esquina superior derecha para actualizar la foto, el nombre, la capacidad, el tipo de equipo, las placas, la aseguradora o la fecha de vencimiento, entre otros datos.\nPara desactivar o dar de baja una unidad: seleccione el botón Deshabilitar para sacarla temporalmente de operación en el sistema, o Eliminar si el vehículo ya no forma parte de la flota de este proveedor.\nPara cambiar el período de tiempo de las estadísticas e incidencias: seleccione la opción Año o Mes/Año en la esquina inferior derecha, e ingrese o seleccione el año correspondiente en el campo numérico o calendario (por ejemplo, 2026).\n\n\n\n\nRegistrar un nuevo proveedor\n\nIngrese al módulo Catálogos.\nSeleccione la pestaña Proveedores.\nHaga clic en el botón + Nuevo proveedor.\n\nEl sistema abrirá la ventana Registro de nuevo Proveedor.\n\nCapture el nombre del proveedor.\nSeleccione el giro correspondiente.\nCapture el nombre del contacto principal.\nHaga clic en Crear proveedor.\n\n\n\n\n\n\n\nFigura 7.15: Figura 58. Nuevo proveedor\n\n\n\nEl sistema registrará el proveedor y este aparecerá en el listado de proveedores.\nSi desea cancelar el registro antes de guardar la información, haga clic en Cancelar.\n\n\nRegistrar un nuevo contacto\n\nSeleccione un proveedor del listado.\nHaga clic en el botón + Nuevo contacto.\n\nEl sistema abrirá la ventana para registrar la información del contacto.\n\nCapture la información solicitada.\nGuarde los cambios.\n\n\n\n\n\n\n\nFigura 7.16: Figura 59. Nuevo contacto proveedores\n\n\n\nEl nuevo contacto quedará asociado al proveedor seleccionado.\n\n\nBuscar un proveedor\nCapture el nombre del proveedor en la barra de búsqueda ubicada en la parte superior del listado.\nEl sistema mostrará únicamente los proveedores que coincidan con el criterio de búsqueda.\n\n\nFiltrar proveedores\n\nHaga clic en el botón Filtros.\nSeleccione los criterios de búsqueda deseados.\nAplique los filtros.\n\n\n\n\n\n\n\nFigura 7.17: Figura 60. Filtro proveedores\n\n\n\nEl sistema actualizará el listado mostrando únicamente los proveedores que cumplan con los criterios seleccionados.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Catálogos</span>"
+    ]
+  },
+  {
+    "objectID": "07-catalogos.html#tipos-de-equipos",
+    "href": "07-catalogos.html#tipos-de-equipos",
+    "title": "7  Catálogos",
+    "section": "7.4 Tipos de Equipos",
+    "text": "7.4 Tipos de Equipos\nEl catálogo de Tipos de Equipos permite administrar los diferentes equipos utilizados durante la operación logística. Cada tipo de equipo puede clasificarse según su función dentro del proceso de transporte y contar con una descripción de su caso de uso.\n\nCrear Tipo de Equipo\n\n\n\n\n\n\nFigura 7.18: Figura 61. Tipos de equipos\n\n\n\n\nIngrese al módulo Catálogos y seleccione la pestaña Tipos de Equipos.\nSeleccione Nuevo Tipo de Equipo.\nCapture la siguiente información:\n\nNombre del equipo.\nTipo de operación:\n\nTransporte.\nCarga.\nFull.\n\nCaso de uso.\n\nSeleccione Crear Equipo para guardar el registro.\n\n\n\n\n\n\n\nFigura 7.19: Figura 62. Nuevo equipo\n\n\n\nNota: las opciones Transporte, Carga y Full son configuraciones opcionales que permiten definir el uso del equipo dentro de la operación.\n\n\nFuncionalidades disponibles\n\nBuscar tipos de equipo por nombre.\nRegistrar nuevos tipos de equipo.\nConsultar los tipos de equipo registrados.\nIdentificar si un tipo de equipo aplica para Transporte, Carga o Full.\nEditar la información de un tipo de equipo mediante el botón Editar.\nEliminar un tipo de equipo mediante el botón Eliminar.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Catálogos</span>"
+    ]
+  },
+  {
+    "objectID": "07-catalogos.html#direcciones",
+    "href": "07-catalogos.html#direcciones",
+    "title": "7  Catálogos",
+    "section": "7.5 Direcciones",
+    "text": "7.5 Direcciones\nEl catálogo de Direcciones permite administrar las ubicaciones utilizadas durante la operación logística. Estas direcciones pueden clasificarse como Aduana, TIF u Otra, y serán utilizadas como puntos de origen o destino en los viajes.\n\n\n\n\n\n\nFigura 7.20: Figura 63. Direcciones\n\n\n\n\nCrear Dirección\n\nIngrese al módulo Catálogos y seleccione la pestaña Direcciones.\nSeleccione Nueva Dirección.\nCapture la siguiente información:\n\nTipo de dirección (Aduana, TIF u Otra).\nNombre.\nDirección.\nRadio de geocerca (metros).\nCiudad de referencia para el tabulador de costos.\n\nSeleccione la ubicación geográfica en el mapa para georreferenciar la dirección.\nSeleccione Crear Dirección para guardar el registro.\n\n\n\n\n\n\n\nFigura 7.21: Figura 64. Nueva dirección\n\n\n\nLa dirección queda registrada en el catálogo con su ubicación geográfica y estará disponible para ser utilizada como origen, destino o punto de referencia durante la creación y seguimiento de los viajes.\n\n\nFuncionalidades disponibles\n\nBuscar direcciones por nombre.\nFiltrar direcciones registradas.\nRegistrar nuevas direcciones.\nConsultar la información detallada de una dirección.\nVisualizar la ubicación de la dirección en el mapa.\nEditar la información de una dirección existente.\nActivar o desactivar direcciones según sea necesario.\n\nNota: al hacer clic en una dirección registrada y en el ícono del mapa, se abre una ventana con una previsualización de la ubicación.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Catálogos</span>"
+    ]
+  },
+  {
+    "objectID": "07-catalogos.html#rutas",
+    "href": "07-catalogos.html#rutas",
+    "title": "7  Catálogos",
+    "section": "7.6 Rutas",
+    "text": "7.6 Rutas\nEl catálogo de Rutas permite administrar las rutas utilizadas en la operación logística. Cada ruta relaciona una ciudad de origen con una ciudad de destino y almacena la distancia y el tiempo estimado de traslado, facilitando la planeación de los viajes.\n\n\n\n\n\n\nFigura 7.22: Figura 65. Rutas\n\n\n\n\nCrear Ruta\n\nIngrese al módulo Catálogos y seleccione la pestaña Rutas.\nSeleccione Nueva Ruta.\nSeleccione la ciudad de origen.\nSeleccione la ciudad de destino.\nHaga clic en Calcular distancia y tiempo para que el sistema obtenga automáticamente la distancia y la duración estimada del recorrido.\nCapture el código de la ruta.\nSeleccione Crear Ruta para guardar el registro.\n\n\n\n\n\n\n\nFigura 7.23: Figura 66. Nueva ruta\n\n\n\n\n\nFuncionalidades disponibles\n\nBuscar rutas registradas mediante la barra de búsqueda.\nAplicar filtros para localizar rutas específicas.\n\n\n\n\n\n\n\nFigura 7.24: Figura 67. Filtros de rutas\n\n\n\n\nRegistrar nuevas rutas.\nCalcular automáticamente la distancia y el tiempo estimado entre dos ciudades.\nConsultar la información de origen, destino, distancia y duración estimada de una ruta.\nVisualizar el detalle de una ruta mediante la opción Ver más.\nEditar, activar o desactivar rutas registradas.\n\n\n\nPuntos intermedios\nAl seleccionar una ruta y hacer clic en Ver más, el sistema abre una vista del mapa con los puntos disponibles de la ruta, donde es posible elegirlos y ordenarlos según la necesidad.\n\n\n\n\n\n\nFigura 7.25: Figura 68. Más información de la ruta",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Catálogos</span>"
+    ]
+  },
+  {
+    "objectID": "07-catalogos.html#zonas-de-no-parar",
+    "href": "07-catalogos.html#zonas-de-no-parar",
+    "title": "7  Catálogos",
+    "section": "7.7 Zonas de No Parar",
+    "text": "7.7 Zonas de No Parar\nEl módulo Zonas de No Parar permite administrar los tramos o zonas identificadas como de riesgo dentro de una ruta. Estas zonas sirven como referencia para alertar a los operadores sobre lugares donde se recomienda no realizar detenciones durante el trayecto.\n\n\n\n\n\n\nFigura 7.26: Figura 69. Más información de rutas (Zonas de no parar)\n\n\n\n\nCrear Zona de No Parar\n\nIngrese al detalle de una ruta y seleccione la pestaña Zonas de no parar.\nSeleccione Crear nueva zona de no parar.\nUbique la zona sobre el mapa.\nGuarde el registro.\n\n\n\nFuncionalidades disponibles\n\nConsultar las zonas de no parar asociadas a una ruta.\nBuscar zonas mediante la barra de búsqueda.\nVisualizar las zonas registradas sobre el mapa.\nIdentificar el nivel de riesgo de cada zona mediante una etiqueta de color.\nAgregar una zona de no parar a la ruta.\nEditar la información de una zona existente.\nEliminar una zona registrada.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Catálogos</span>"
+    ]
+  },
+  {
+    "objectID": "08-dashboard.html",
+    "href": "08-dashboard.html",
+    "title": "8  Dashboard",
+    "section": "",
+    "text": "Funcionalidades disponibles\nEl Dashboard proporciona una vista ejecutiva y operativa de la información registrada en el sistema BOL. A través de indicadores (KPIs) y gráficas, el usuario puede consultar el comportamiento de la operación, analizar el desempeño de clientes, proveedores, operadores y equipos, así como evaluar indicadores de rentabilidad.\nLa información presentada en el Dashboard puede filtrarse por diferentes criterios para facilitar el análisis y la toma de decisiones.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Dashboard</span>"
+    ]
+  },
+  {
+    "objectID": "08-dashboard.html#aplicar-filtros",
+    "href": "08-dashboard.html#aplicar-filtros",
+    "title": "8  Dashboard",
+    "section": "8.1 Aplicar filtros",
+    "text": "8.1 Aplicar filtros\nPara consultar información específica:\n\nIngrese al módulo Dashboard.\nSeleccione el período mediante el calendario.\nSeleccione un cliente, si desea visualizar información de un cliente específico.\nSeleccione un proveedor, si desea consultar únicamente las operaciones asociadas a dicho proveedor.\nSeleccione un estado de la operación.\nHaga clic en Aplicar filtros.\n\nEl sistema actualizará todas las métricas y gráficas de acuerdo con los filtros seleccionados.\nSi desea eliminar los filtros aplicados, haga clic en Limpiar.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Dashboard</span>"
+    ]
+  },
+  {
+    "objectID": "08-dashboard.html#exportar-información",
+    "href": "08-dashboard.html#exportar-información",
+    "title": "8  Dashboard",
+    "section": "8.2 Exportar información",
+    "text": "8.2 Exportar información\nHaga clic en el botón Exportar ubicado en la parte superior derecha.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Dashboard</span>"
+    ]
+  },
+  {
+    "objectID": "08-dashboard.html#resumen-ejecutivo",
+    "href": "08-dashboard.html#resumen-ejecutivo",
+    "title": "8  Dashboard",
+    "section": "8.3 Resumen Ejecutivo",
+    "text": "8.3 Resumen Ejecutivo\n\n\n\n\n\n\nFigura 8.2: Figura 71. Dashboard (Resumen ejecutivo)\n\n\n\nOperaciones del período\nMuestra la cantidad total de viajes u operaciones registradas durante el período seleccionado. Este indicador permite conocer el volumen general de la operación.\nFacturación total\nMuestra el importe total facturado durante el período seleccionado, representando los ingresos generados por la operación.\nCosto proveedor\nIndica el monto total correspondiente a los costos generados por los servicios prestados por los proveedores.\nUtilidad total\nRepresenta la utilidad obtenida durante el período, calculada como la diferencia entre la facturación y los costos registrados.\nMargen promedio\nIndica el porcentaje promedio de utilidad generado durante el período seleccionado, permitiendo evaluar la rentabilidad de la operación.\nProveedor N.º 1\nMuestra el proveedor con mayor participación en la operación durante el período consultado.\nCliente N.º 11\nIndica el cliente con mayor volumen de operaciones registradas durante el período.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Dashboard</span>"
+    ]
+  },
+  {
+    "objectID": "08-dashboard.html#gráficas",
+    "href": "08-dashboard.html#gráficas",
+    "title": "8  Dashboard",
+    "section": "8.4 Gráficas",
+    "text": "8.4 Gráficas\nOperaciones por mes\nPresenta el número de operaciones realizadas en cada mes, permitiendo comparar el comportamiento de la operación entre diferentes años e identificar tendencias de crecimiento o disminución.\nFacturación vs. Utilidad\nCompara la facturación y la utilidad obtenidas en cada período. Esta gráfica permite identificar si el incremento en las ventas genera una mejora en la rentabilidad.\nOperaciones por estatus\nMuestra la distribución de las operaciones de acuerdo con su estatus, como Descargado, En ruta, Pendiente, Cancelado, entre otros. Permite conocer el estado actual de las operaciones registradas.\nTop 10 proveedores\nPresenta los diez proveedores con mayor participación dentro de la operación, considerando el monto o utilidad generada.\nTop 10 clientes\nMuestra los clientes con mayor participación mediante un gráfico tipo Treemap, donde el tamaño de cada bloque representa el volumen de operaciones correspondiente a cada cliente.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Dashboard</span>"
+    ]
+  },
+  {
+    "objectID": "08-dashboard.html#análisis-operativo",
+    "href": "08-dashboard.html#análisis-operativo",
+    "title": "8  Dashboard",
+    "section": "8.5 Análisis Operativo",
+    "text": "8.5 Análisis Operativo\nLa pestaña Análisis Operativo permite evaluar el desempeño operativo de los recursos involucrados en la ejecución de los viajes.\n\n\n\n\n\n\nFigura 8.3: Figura 72. Dashboard (Análisis Operativo)\n\n\n\nOperadores del período\nPresenta a los operadores con mayor número de viajes realizados durante el período seleccionado, facilitando la identificación de la carga de trabajo de cada operador.\nUso de Equipos (Placas Tracto)\nMuestra la cantidad de viajes realizados por cada unidad tractora, permitiendo analizar el nivel de utilización de los equipos disponibles.\nOperaciones por proveedor\nPresenta la distribución porcentual de las operaciones realizadas por cada proveedor mediante una gráfica de dona, permitiendo identificar cuáles concentran la mayor participación.\nHeatmap: operador por mes\nMuestra una matriz de calor con la actividad mensual de cada operador. La intensidad del color representa el nivel de actividad, facilitando la identificación de operadores con mayor o menor número de viajes durante cada mes.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Dashboard</span>"
+    ]
+  },
+  {
+    "objectID": "08-dashboard.html#rentabilidad",
+    "href": "08-dashboard.html#rentabilidad",
+    "title": "8  Dashboard",
+    "section": "8.6 Rentabilidad",
+    "text": "8.6 Rentabilidad\nLa pestaña Rentabilidad permite analizar el desempeño financiero de la operación.\n\n\n\n\n\n\nFigura 8.4: Figura 73. Dashboard (Rentabilidad)\n\n\n\nMargen porcentual por cliente\nPresenta el porcentaje de margen obtenido por cada cliente, permitiendo identificar aquellos que generan una mayor rentabilidad para la empresa.\nCascada P&L (Profit & Loss)\nMuestra el comportamiento financiero del período mediante un gráfico de cascada que incluye la facturación total, el costo del proveedor y la utilidad neta. Esta gráfica facilita la comprensión de cómo se obtiene el resultado financiero final.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Dashboard</span>"
+    ]
+  },
+  {
+    "objectID": "08-dashboard.html#proveedores-y-equipos",
+    "href": "08-dashboard.html#proveedores-y-equipos",
+    "title": "8  Dashboard",
+    "section": "8.7 Proveedores y Equipos",
+    "text": "8.7 Proveedores y Equipos\nLa pestaña Proveedores y Equipos concentra la información relacionada con los proveedores y las unidades utilizadas en la operación.\nEn esta vista se muestran los indicadores, tablas o gráficas disponibles para analizar la utilización de equipos asociados a cada proveedor, considerando los filtros aplicados. La información presentada dependerá de los datos registrados en el sistema.\n\n\n\n\n\n\nFigura 8.5: Figura 74. Dashboard (Proveedores y equipo)",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Dashboard</span>"
+    ]
+  },
+  {
+    "objectID": "09-liquidaciones.html",
+    "href": "09-liquidaciones.html",
+    "title": "9  Liquidaciones",
+    "section": "",
+    "text": "9.1 Consultar consumo de combustible\nEl módulo Liquidaciones permite consultar los movimientos registrados de las unidades relacionados con:\nAdemás, desde este módulo es posible buscar información, filtrar los registros por un rango de fechas y consultar el detalle de cada movimiento.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Liquidaciones</span>"
+    ]
+  },
+  {
+    "objectID": "09-liquidaciones.html#consultar-consumo-de-combustible",
+    "href": "09-liquidaciones.html#consultar-consumo-de-combustible",
+    "title": "9  Liquidaciones",
+    "section": "",
+    "text": "En el menú superior, haga clic en Liquidaciones.\nSeleccione la pestaña Consumos de combustible. Aquí encontrará el listado de todas las cargas de combustible registradas, con la siguiente información:\n\nFecha.\nFolio.\nPlaca.\nCombustible.\nLitros.\nPrecio por litro.\nCosto total.\nOperador.\nGasolinera.\n\nBusque o filtre la información (opcional):\n\nUtilice el campo Buscar para localizar un registro.\nHaga clic en Filtros para seleccionar una fecha de inicio y una fecha de fin, y aplique el filtro para visualizar únicamente los movimientos registrados dentro de ese período.\n\nSeleccione cualquier registro de la lista para consultar el detalle. En el panel derecho se mostrará la información completa del consumo, como:\n\nFecha de venta.\nPlaca.\nLitros.\nCosto.\nTipo de combustible.\nOdómetro.\nOperador.\nGasolinera.\nFolio de venta.\n\n\n\n\n\n\n\n\nFigura 9.2: Figura 76. Detalle del consumo\n\n\n\n\nRegistrar consumo de combustible\n\nSeleccione el botón azul Importar CSV ubicado en la esquina superior derecha de la tabla.\nPara subir el reporte del proveedor, seleccione el recuadro gris que indica Archivo CSV dentro de la ventana emergente para buscar y cargar el archivo correspondiente (asegúrese de que no supere los 50 MB).\nSeleccione el botón Continuar una vez que el archivo se haya cargado correctamente en el recuadro.\nEspere a que el sistema procese la información. Al finalizar, los consumos importados estarán disponibles en el listado del módulo.\n\nPara cancelar el proceso, seleccione el botón Cancelar si desea cerrar la ventana sin subir ninguna información.\nOpciones adicionales disponibles en esta ventana:\n\nPara revisar cargas anteriores: seleccione el botón Historial para consultar las importaciones masivas que se han realizado previamente en el sistema.\n\n\n\n\n\n\n\nFigura 9.3: Figura 77. Historial de importaciones\n\n\n\n\nPara segmentar los registros de la tabla: seleccione el botón Filtros si requiere buscar consumos por operador o rango de fechas específico.\n\n\n\n\n\n\n\nFigura 9.4: Figura 78. Filtros (Consumos de combustible)",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Liquidaciones</span>"
+    ]
+  },
+  {
+    "objectID": "09-liquidaciones.html#consultar-cruces-de-casetas",
+    "href": "09-liquidaciones.html#consultar-cruces-de-casetas",
+    "title": "9  Liquidaciones",
+    "section": "9.2 Consultar cruces de casetas",
+    "text": "9.2 Consultar cruces de casetas\n\n\n\n\n\n\nFigura 9.5: Figura 79. Cruces de casetas\n\n\n\n\nSeleccione la pestaña Cruces de Casetas. Aquí se muestran todos los cruces de peaje registrados, con las siguientes columnas:\n\nFecha.\nTag.\nNúmero económico.\nCaseta.\nCarril.\nClase.\nImporte.\nSaldo.\nConsecutivo.\n\nBusque un registro (opcional) utilizando el campo Buscar o el botón Filtros para localizar un cruce específico.\n\n\n\n\n\n\n\nFigura 9.6: Figura 81. Filtros cruces de caseta\n\n\n\n\nSeleccione un registro de la lista para consultar el detalle. En el panel derecho se mostrará la información detallada del cruce, como:\n\nFecha del cruce.\nTag.\nNúmero económico.\nPlaca.\nCaseta.\nCarril.\nClase.\nImporte.\nSaldo.\nFecha de aplicación.\nConsecutivo.\n\n\n\n\n\n\n\n\nFigura 9.7: Figura 80. Detalle del cruce de caseta\n\n\n\n\nRegistrar cruces de casetas\n\nSeleccione el botón azul Importar CSV ubicado en la esquina superior derecha de la tabla.\nPara subir el reporte del proveedor, seleccione el recuadro gris que indica Archivo CSV dentro de la ventana emergente para buscar y cargar el archivo correspondiente (asegúrese de que no supere los 50 MB).\nSeleccione el botón Continuar una vez que el archivo se haya cargado correctamente en el recuadro.\nEspere a que el sistema procese la información. Al finalizar, los cruces importados estarán disponibles en el listado del módulo.\n\n\n\n\n\n\n\nFigura 9.8: Figura 82. Importar cruces de caseta\n\n\n\nPara cancelar el proceso, seleccione el botón Cancelar si desea cerrar la ventana sin subir ninguna información.\nOpciones adicionales disponibles en esta ventana:\n\nPara revisar cargas anteriores: seleccione el botón Historial para consultar las importaciones masivas que se han realizado previamente en el sistema.\nPara segmentar los registros de la tabla: seleccione el botón Filtros si requiere buscar cruces de caseta por rango de fechas específico.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Liquidaciones</span>"
+    ]
+  },
+  {
+    "objectID": "10-panel-notificaciones.html",
+    "href": "10-panel-notificaciones.html",
+    "title": "10  Panel de Notificaciones",
+    "section": "",
+    "text": "10.1 Acceso\nEl Panel de Notificaciones permite consultar de forma centralizada los eventos relevantes generados por el sistema, como actualizaciones de viajes, cartas de instrucción, asignaciones de operadores y equipos, así como cambios en referencias y otros procesos operativos.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Panel de Notificaciones</span>"
+    ]
+  },
+  {
+    "objectID": "10-panel-notificaciones.html#acceso",
+    "href": "10-panel-notificaciones.html#acceso",
+    "title": "10  Panel de Notificaciones",
+    "section": "",
+    "text": "Haga clic en el ícono de Notificaciones ubicado en la parte superior de la aplicación.\nSe desplegará el panel de notificaciones.\n\n\nFuncionalidades\nBúsqueda\nEn la parte superior del panel se encuentra el campo Cadena de búsqueda, que permite localizar notificaciones específicas mediante palabras clave, como:\n\nNúmero de referencia.\nNúmero de viaje.\nOperador.\nEquipo.\nTipo de notificación.\n\nLa lista se actualizará conforme se escriba el criterio de búsqueda.\nFiltros por estado\nEl panel organiza las notificaciones en tres categorías:\n\nTodo: muestra todas las notificaciones.\nNuevas: muestra únicamente las notificaciones pendientes de revisión.\nLeídas: muestra las notificaciones que ya fueron marcadas como leídas.\n\nMarcar todo como leído\nEl botón Marcar todo como leído cambia el estado de todas las notificaciones pendientes a Leídas, facilitando la administración del panel.\nFiltro de notificaciones\nEl botón Filtro permite aplicar criterios adicionales para visualizar únicamente determinados tipos de notificaciones, de acuerdo con la configuración disponible en el sistema.\n\n\n\n\n\n\nFigura 10.2: Figura 84. Filtro notificaciones\n\n\n\nInformación de cada notificación\n\n\n\n\n\n\nFigura 10.3: Figura 85. Detalle notificación\n\n\n\nCada registro muestra información relevante del evento, incluyendo:\n\nTipo de notificación.\nReferencia o viaje relacionado.\nDescripción del cambio realizado.\nCampos modificados, cuando aplique.\nFecha y hora en que se generó la notificación.\nEstado de la notificación (por ejemplo, Nueva).\n\nDependiendo del tipo de evento, la notificación puede incluir información como:\n\nActualización de información en RECO.\nModificación de una carta de instrucción.\nAsignación de operador.\nAsignación de equipo.\nCambios en proveedores, temperatura requerida, fechas de despacho, entre otros.\n\nConsulta del detalle\nAl seleccionar una notificación, el sistema dirige al usuario al registro o módulo correspondiente para consultar el detalle del cambio o continuar con el proceso relacionado.\n\nLas notificaciones identificadas como Nueva permanecerán en ese estado hasta que sean consultadas o marcadas como leídas.\nEl historial de notificaciones permite dar seguimiento a las modificaciones realizadas dentro del sistema.\nSe recomienda revisar periódicamente las notificaciones para mantenerse informado sobre los cambios que impactan la operación.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Panel de Notificaciones</span>"
+    ]
+  },
+  {
+    "objectID": "11-modulo-configuracion.html",
+    "href": "11-modulo-configuracion.html",
+    "title": "11  Módulo de Configuración",
+    "section": "",
+    "text": "Acceso\nEl Módulo de Configuración concentra las opciones de administración de la cuenta del usuario, permitiendo gestionar aspectos relacionados con la seguridad y el acceso al sistema.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Módulo de Configuración</span>"
+    ]
+  },
+  {
+    "objectID": "11-modulo-configuracion.html#cambiar-contraseña",
+    "href": "11-modulo-configuracion.html#cambiar-contraseña",
+    "title": "11  Módulo de Configuración",
+    "section": "11.1 Cambiar contraseña",
+    "text": "11.1 Cambiar contraseña\nLa opción Cambiar contraseña permite actualizar la contraseña de acceso al sistema.\n\nProcedimiento\n\nIngrese al menú Configuración.\nSeleccione Cambiar contraseña.\nCapture la información solicitada:\n\nContraseña actual.\nNueva contraseña.\nConfirmación de la nueva contraseña.\n\nHaga clic en Guardar.\n\n\n\n\n\n\n\nFigura 11.2: Figura 87. Cambiar contraseña\n\n\n\nEl sistema validará la información y confirmará el cambio cuando el proceso concluya correctamente.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Módulo de Configuración</span>"
+    ]
+  },
+  {
+    "objectID": "11-modulo-configuracion.html#roles-y-permisos",
+    "href": "11-modulo-configuracion.html#roles-y-permisos",
+    "title": "11  Módulo de Configuración",
+    "section": "11.2 Roles y Permisos",
+    "text": "11.2 Roles y Permisos\nEsta sección sirve para definir, estructurar y controlar los niveles de acceso de los usuarios dentro de la plataforma. Permite la creación de perfiles específicos (roles) y la asignación detallada de sus facultades operativas (permisos), tales como la gestión de reportes con IA, visualización de catálogos, descarga de archivos o control de puntos de verificación.\n\nConsultar un perfil existente\nSeleccione el rol deseado en el menú desplegable Seleccionar rol (esquina superior izquierda). Las casillas marcadas indicarán las acciones permitidas para ese perfil.\n\n\nBuscar un rol específico\nIngrese una palabra clave en la barra Buscar por categoría, nombre, acción… para localizar rápidamente una función dentro de los bloques de permisos.\n\n\nCrear un nuevo perfil de acceso\nSeleccione el botón + Nuevo Rol ubicado en la esquina superior derecha. En la ventana emergente, ingrese el nombre y la descripción correspondientes, y seleccione Guardar Cambios.\n\n\n\n\n\n\nFigura 11.3: Figura 88. Registro nuevo rol\n\n\n\n\n\nAsignar o remover accesos\nMarque o desmarque las casillas de verificación individuales de cada acción. Si desea otorgar o quitar todas las facultades de una categoría, marque la casilla Seleccionar todas del bloque correspondiente.\n\n\nEliminar un rol del sistema\nSeleccione el botón Eliminar en la esquina superior derecha si requiere borrar permanentemente el perfil seleccionado de la l ista.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Módulo de Configuración</span>"
+    ]
+  },
+  {
+    "objectID": "11-modulo-configuracion.html#cerrar-sesión",
+    "href": "11-modulo-configuracion.html#cerrar-sesión",
+    "title": "11  Módulo de Configuración",
+    "section": "11.3 Cerrar sesión",
+    "text": "11.3 Cerrar sesión\nLa opción Cerrar sesión finaliza la sesión activa del usuario.\n\nProcedimiento\n\nHaga clic sobre el perfil de usuario.\nSeleccione Cerrar sesión.\n\nEl sistema cerrará la sesión y redirigirá a la pantalla de inicio de sesión.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Módulo de Configuración</span>"
+    ]
+  },
+  {
+    "objectID": "Anexos.html",
+    "href": "Anexos.html",
+    "title": "12  Anexos",
+    "section": "",
+    "text": "12.1 Soporte Técnico\nPara consultas, dudas o incidencias relacionadas con el uso del sistema BOL, puede contactar al equipo de soporte técnico a través de los siguientes medios:",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Anexos</span>"
+    ]
+  },
+  {
+    "objectID": "Anexos.html#soporte-técnico",
+    "href": "Anexos.html#soporte-técnico",
+    "title": "12  Anexos",
+    "section": "",
+    "text": "Correo electrónico: contacto@hmhsistemas.com.mx\nTeléfono: 312 323 7023\nHorario de atención: 9:00 a. m. a 6:00 p. m.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Anexos</span>"
+    ]
+  },
+  {
+    "objectID": "Anexos.html#preguntas-frecuentes",
+    "href": "Anexos.html#preguntas-frecuentes",
+    "title": "12  Anexos",
+    "section": "12.2 Preguntas Frecuentes",
+    "text": "12.2 Preguntas Frecuentes\n¿Qué hago si no puedo iniciar sesión al sistema?\nVerifique que su correo electrónico y contraseña sean correctos. Si el problema persiste, contacte al administrador del sistema para validar el estado de su cuenta.\n¿Qué significan los colores en la tabla de viajes?\n\nFila amarilla con ícono de advertencia: el viaje requiere atención, ya que puede contener información pendiente o datos por validar.\nFila con ícono verde de verificación: el viaje no presenta observaciones y su información está completa.\n\n¿Qué diferencia hay entre un Previaje y un Viaje?\nUn Previaje es una solicitud de transporte pendiente de validación. Una vez confirmada la información (cliente, origen, destino, mercancía), el Previaje se convierte en un Viaje operativo, disponible para su programación y seguimiento.\n¿Cómo consulto la ubicación en tiempo real de una unidad?\nIngrese al módulo de Viajes y utilice la pestaña de Vista GPS, donde podrá ver el semáforo de conexión, la última ubicación reportada y visualizarla en el mapa.\n¿Puedo consolidar más de un viaje en una sola unidad?\nSí, mediante la función Unir en Full, disponible en el módulo de Viajes, es posible agrupar cargas compatibles en un mismo viaje.\n¿Qué hago si no encuentro un cliente, proveedor o ruta al crear un viaje?\nVerifique primero en el módulo de Catálogos si el registro existe. Si no está disponible, puede crearlo desde ahí, o directamente desde el formulario de creación del viaje mediante las opciones correspondientes.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Anexos</span>"
+    ]
+  },
+  {
+    "objectID": "Anexos.html#glosario",
+    "href": "Anexos.html#glosario",
+    "title": "12  Anexos",
+    "section": "12.3 Glosario",
+    "text": "12.3 Glosario\n\nBOL\n\nNombre del sistema de gestión utilizado para la administración de viajes y operaciones logísticas.\n\nBSL\n\nReferencia interna asignada a un viaje o embarque dentro del sistema.\n\nCI\n\nCarta de Instrucciones. Documento que detalla los datos de identificación del viaje, su punto de carga, descripción de la carga, ruta, origen y destino.\n\nETA\n\nEstimated Time of Arrival (Hora Estimada de Llegada). Fecha y hora en la que se espera que la unidad llegue a su destino.\n\nFull\n\nConsolidación de dos o más cargas compatibles en un mismo viaje, compartiendo el mismo recorrido y seguimiento.\n\nGPS\n\nSistema de Posicionamiento Global, utilizado para el rastreo en tiempo real de las unidades de transporte.\n\nKPI\n\nKey Performance Indicator (Indicador Clave de Desempeño). Métrica utilizada para evaluar el rendimiento de la operación.\n\nPedimento\n\nDocumento oficial requerido para operaciones aduanales de importación o exportación.\n\nRFC\n\nRegistro Federal de Contribuyentes. Identificador fiscal utilizado para clientes y proveedores en México.\n\nTIF\n\nTipo de dirección utilizada para clasificar ubicaciones dentro del catálogo de Direcciones.\n\nZona de No Parar\n\nTramo o área identificada como de riesgo dentro de una ruta, en la cual se recomienda no realizar detenciones durante el trayecto.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Anexos</span>"
+    ]
+  },
+  {
+    "objectID": "Anexos.html#requisitos-técnicos",
+    "href": "Anexos.html#requisitos-técnicos",
+    "title": "12  Anexos",
+    "section": "12.4 Requisitos Técnicos",
+    "text": "12.4 Requisitos Técnicos\nPara el uso correcto del sistema BOL, se recomienda contar con lo siguiente:\n\nNavegador web: versión actualizada de Google Chrome, Microsoft Edge o Mozilla Firefox.\nConexión a internet: estable, con velocidad mínima recomendada para el uso de mapas y actualización en tiempo real.\nResolución de pantalla: 1366x768 píxeles o superior, para una correcta visualización de tablas y gráficas.\nDispositivo: computadora de escritorio o laptop (el sistema no está optimizado para dispositivos móviles).",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Anexos</span>"
+    ]
+  },
+  {
+    "objectID": "Anexos.html#control-de-versiones",
+    "href": "Anexos.html#control-de-versiones",
+    "title": "12  Anexos",
+    "section": "12.5 Control de Versiones",
+    "text": "12.5 Control de Versiones\n\n\n\n\n\n\n\n\n\nVersión\nFecha\nDescripción\nAutor\n\n\n\n\n1.0\n20 de julio de 2026\nVersión inicial del manual\nHMH Sistemas",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Anexos</span>"
+    ]
+  }
+]
