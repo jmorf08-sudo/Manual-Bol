@@ -8,3 +8,11 @@
 
 ![Figura 1. Inicio de Sesión](imagenes/IMG-1.png){#fig-inicio-sesion}
 
+## Recomendación de Configuración: Doble Pantalla
+
+Para un aprovechamiento óptimo del sistema BOL, se recomienda utilizar una configuración de **dos pantallas**:
+
+- **Pantalla principal**: destinada al uso general del sistema (módulos de Previajes, pre-programación, Viajes, Catálogos, Dashboard, etc.).
+- **Pantalla secundaria**: destinada a la pestaña de mapa, donde se visualizan en tiempo real las ubicaciones, transiciones, trazos y movimientos de las unidades.
+
+Esta configuración permite dar seguimiento simultáneo a la operación general del sistema y al monitoreo geográfico de los viajes, sin necesidad de alternar constantemente entre pestañas.

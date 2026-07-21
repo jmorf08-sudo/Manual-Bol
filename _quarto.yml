@@ -21,9 +21,9 @@ book:
     - 01-introduccion.qmd
     - 02-descripcion-general.qmd
     - 03-requisitos-acceso.qmd
-    - 04-modulo-viajes.qmd
-    - 05-modulo-previajes.qmd
-    - 06-modulo-preprogramacion.qmd
+    - 04-modulo-previajes.qmd
+    - 05-modulo-preprogramacion.qmd
+    - 06-modulo-viajes.qmd
     - 07-catalogos.qmd
     - 08-dashboard.qmd
     - 09-liquidaciones.qmd

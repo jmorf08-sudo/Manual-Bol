@@ -1,6 +1,6 @@
 # Módulo de Previajes
 
-![Figura 35. Módulo previajes](imagenes/IMG-27.png){#fig-modulo-previajes}
+![Figura 2. Módulo previajes](imagenes/IMG-27.png){#fig-modulo-previajes}
 
 El módulo Previajes se utiliza para recibir, revisar y preparar solicitudes de transporte antes de convertirlas en viajes operativos.
 
@@ -16,7 +16,7 @@ Aquí se muestran las referencias enviadas por el cliente o capturadas previamen
 
 ## Confirmar Previajes
 
-![Figura 36. Confirmar previaje](imagenes/IMG-28.png){#fig-confirmar-previaje}
+![Figura 3. Confirmar previaje](imagenes/IMG-28.png){#fig-confirmar-previaje}
 
 1. Ingrese al módulo **Previajes**.
 2. Localice los previajes que desea confirmar utilizando la barra de búsqueda o los filtros disponibles.
@@ -37,7 +37,7 @@ Aquí se muestran las referencias enviadas por el cliente o capturadas previamen
 6. Si el cliente no existe en el catálogo, seleccione **Crear este Cliente** para registrarlo.
 7. Seleccione **Confirmar Viaje y Continuar** para guardar el viaje y continuar con el siguiente previaje.
 
-![Figura 37. Confirmar previajes](imagenes/IMG-76.png){#fig-confirmar-previajes-76}
+![Figura 4. Confirmar previajes](imagenes/IMG-76.png){#fig-confirmar-previajes-76}
 
 8. Repita el proceso hasta confirmar todos los previajes seleccionados.
 
@@ -58,10 +58,10 @@ Desde esta ventana es posible realizar ajustes sobre los previajes previamente c
 2. Actualice la información deseada en el formulario.
 3. Seleccione **Guardar cambios**.
 
-![Figura 38. Editar previaje](imagenes/IMG-29.png){#fig-editar-previaje}
+![Figura 5. Editar previaje](imagenes/IMG-29.png){#fig-editar-previaje}
 
 ## Detalle de previaje
 
 Esta vista muestra la información detallada relacionada con el previaje seleccionado.
 
-![Figura 39. Detalle del previaje](imagenes/IMG-77.png){#fig-detalle-previaje}
+![Figura 6. Detalle del previaje](imagenes/IMG-77.png){#fig-detalle-previaje}

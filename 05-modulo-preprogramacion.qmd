@@ -10,7 +10,7 @@ En este módulo el usuario puede consultar los viajes pendientes, validar la inf
 
 El sistema mostrará el listado de todos los viajes pendientes de pre-programación.
 
-![Figura 40. Pre-programación](imagenes/IMG-30.png){#fig-pre-programacion}
+![Figura 7. Pre-programación](imagenes/IMG-30.png){#fig-pre-programacion}
 
 ### Confirmar uno o varios viajes
 
@@ -20,7 +20,7 @@ El sistema mostrará el listado de todos los viajes pendientes de pre-programaci
 
 El sistema abrirá la ventana **Confirmar múltiples viajes**. Si se seleccionó más de un viaje, en la parte superior derecha se mostrará el indicador **Viaje X de Y**, indicando el avance del proceso.
 
-![Figura 41. Confirmar viaje](imagenes/IMG-31.png){#fig-confirmar-viaje}
+![Figura 8. Confirmar viaje](imagenes/IMG-31.png){#fig-confirmar-viaje}
 
 ### Captura de la información del viaje
 
@@ -120,7 +120,7 @@ Si desea salir sin guardar la información, haga clic en **Cancelar**.
 
 #### Filtros
 
-![Figura 42. Filtros pre-programación](imagenes/IMG-32.png){#fig-filtros-preprogramacion}
+![Figura 9. Filtros pre-programación](imagenes/IMG-32.png){#fig-filtros-preprogramacion}
 
 1. Haga clic en **Filtros**.
 2. Capture los criterios de búsqueda deseados (**Cliente**, **Tipo de Carga**, **Aduana**, **Destino**).
@@ -133,7 +133,7 @@ El sistema mostrará únicamente los viajes que cumplan con los criterios selecc
 1. Haga clic en **Columnas**.
 2. Seleccione las columnas que desea mostrar u ocultar.
 
-![Figura 43. Columnas pre-programación](imagenes/IMG-33.png){#fig-columnas-preprogramacion}
+![Figura 10. Columnas pre-programación](imagenes/IMG-33.png){#fig-columnas-preprogramacion}
 
 La tabla actualizará la información visible conforme a la selección realizada.
 
