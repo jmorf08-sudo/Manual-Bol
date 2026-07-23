@@ -2,20 +2,145 @@
 
 ## Viajes
 
-![Figura 11. Módulo de Viajes](imagenes/IMG-2.png){#fig-modulo-viajes}
+![Módulo de Viajes](Imagenes/IMG-2.png){#fig-modulo-viajes}
 
-El módulo de Viajes es la pantalla principal del sistema y se muestra automáticamente después de iniciar sesión. Desde esta sección es posible consultar, monitorear y administrar los viajes asociados al proveedor.
+El módulo **Viajes** constituye la base del funcionamiento del Sistema BOL, ya que concentra toda la información necesaria para el seguimiento operativo de las unidades. Desde esta sección el usuario puede consultar el avance de cada viaje, supervisar su estado, identificar incidencias, validar los eventos registrados y acceder a la **Vista GPS** para monitorear la ubicación y el recorrido de las unidades en tiempo real.
 
-Al ingresar al módulo, el sistema abre automáticamente una pestaña adicional en segundo plano que contiene la interfaz de mapa. Esta funcionalidad permite visualizar en tiempo real los trayectos y eventos relacionados con cada viaje.
+La información de cada viaje se presenta de forma organizada mediante una tabla que integra los principales datos operativos, tales como referencias, cliente, proveedor, origen, destino, transporte asignado, temperatura, fecha estimada de arribo (ETA), estado actual y número de contenedor. Asimismo, el módulo incorpora herramientas de búsqueda y filtrado que permiten localizar rápidamente los viajes de interés y visualizar únicamente la información necesaria para la operación.
 
-![Figura 12. Vista GPS Mapa](imagenes/IMG-24.png){#fig-vista-gps-mapa}
+La integración entre la información operativa y el monitoreo geográfico permite mantener un control continuo sobre la ejecución de cada viaje, facilitando la toma de decisiones y la atención oportuna de cualquier eventualidad durante el proceso logístico.
+
+## Operación recomendada con doble pantalla
+
+Con el propósito de optimizar el monitoreo y seguimiento de las operaciones, el Sistema BOL está diseñado para utilizarse preferentemente en una configuración de **dos monitores**, permitiendo visualizar simultáneamente la información administrativa del viaje y su comportamiento geográfico en tiempo real.
+
+Se recomienda distribuir la operación de la siguiente manera:
+
+- **Monitor principal:** destinado al módulo **Viajes**, donde se administran los registros, se consultan los estados operativos, se realizan búsquedas, se aplican filtros y se ejecutan las acciones correspondientes sobre cada viaje.
+
+- **Monitor secundario:** destinado a la **Vista GPS**, donde se monitorea la ubicación de las unidades en tiempo real, el recorrido efectuado, la línea de tiempo de eventos, las incidencias registradas, las transiciones entre estados y demás información geográfica relacionada con la operación.
+
+Esta modalidad de trabajo permite al usuario supervisar de forma simultánea la información administrativa y el comportamiento de las unidades, reduciendo los tiempos de consulta y proporcionando una visión integral de la operación logística.
+
+![Monitoreo operativo utilizando dos pantallas](Imagenes\Vista-detalle-dos-pantallas.png){#fig-vista-detalles-dos-monitores}
+
+## Monitoreo operativo de un viaje
+
+La supervisión de un viaje en BOL está diseñada para realizarse utilizando **dos pantallas de forma simultánea**, permitiendo consultar la información operativa y el monitoreo geográfico al mismo tiempo.
+
+Mientras una pantalla concentra toda la información administrativa y logística del viaje, la segunda muestra el mapa en tiempo real con la ubicación de la unidad, el recorrido realizado y la línea de eventos registrados durante la operación.
+
+Esta forma de trabajo constituye la base del funcionamiento del sistema, ya que permite al operador tomar decisiones con mayor rapidez sin cambiar constantemente entre ventanas.
+
+### 1. Seleccionar el viaje
+
+Desde el módulo **Viajes**, seleccione el viaje que desea supervisar y abra su detalle.
+![Detalle operativo del viaje y monitoreo en tiempo real](imagenes/selección-viaje.png){#fig-monitoreo-viaje}
+
+El sistema mostrará toda la información operativa del viaje, incluyendo:
+
+- Datos generales de la carga.
+- Cliente y proveedor.
+- Operador y unidad asignada.
+- Fechas programadas.
+- Temperaturas configuradas.
+- Estado operativo actual.
+- Servicios, gastos y facturación.
+- Historial y puntos de control.
+
+Al mismo tiempo, la segunda pantalla permanecerá mostrando el mapa correspondiente al mismo viaje.
+
+![Detalle operativo del viaje y monitoreo en tiempo real](imagenes/vista-completa-monitoreo.png){#fig-monitoreo-viaje}
+
+### 2. Supervisar el avance del viaje
+
+Mientras consulta la información del viaje, observe la pantalla del mapa para verificar el comportamiento de la unidad durante el recorrido.
+
+Desde esta vista es posible visualizar:
+
+- La ubicación actual de la unidad.
+- El trazo recorrido y la dirección del viaje.
+- El estado operativo vigente (En tránsito, En carga, En destino, etc.).
+- La línea cronológica de eventos registrados.
+- Marcadores asociados a incidencias y transiciones.
+- Información resumida del evento al seleccionar cualquiera de los puntos del mapa.
+
+Los filtros disponibles permiten mostrar únicamente determinados eventos o viajes, facilitando el seguimiento cuando existen múltiples operaciones activas.
+
+Asimismo, las herramientas de navegación permiten acercar o alejar el mapa para revisar desde una visión general de toda la ruta hasta el detalle específico de una ubicación.
+
+###  3. Analizar las transiciones del viaje
+
+Cada cambio de estado queda registrado automáticamente en la línea de tiempo del viaje.
+
+Las transiciones permiten reconstruir el recorrido operativo de la unidad, identificando:
+
+- cuándo inició la carga;
+- cuándo salió del origen;
+- cuándo entró en tránsito;
+- cuándo llegó al destino;
+- así como cualquier evento extraordinario ocurrido durante la operación.
+
+Esta información facilita la validación del cumplimiento de la ruta y proporciona trazabilidad completa del viaje.
+
+### 4. Registrar una incidencia
+
+Si durante el monitoreo se detecta alguna situación que requiera seguimiento, el operador puede registrarla directamente desde la pantalla del mapa mediante el botón **Nueva incidencia**.
+
+Al seleccionarlo, el sistema muestra un formulario para documentar el evento.
+
+![Registro de una nueva incidencia](imagenes/Levantar-incidencia.png){#fig-levantar-incidencia}
+
+Para registrar una incidencia:
+
+1. Seleccione el tipo de incidencia.
+2. Verifique o ajuste la fecha del evento.
+3. Capture una descripción cuando sea necesario.
+4. Actualice la ETA si el incidente modifica el tiempo estimado de llegada.
+5. Adjunte fotografías o evidencias.
+6. Registre comentarios internos para seguimiento.
+7. Seleccione **Enviar**.
+
+El catálogo de incidencias incluye los eventos operativos previamente configurados por la organización, permitiendo estandarizar el registro de situaciones durante el transporte.
+
+![Catálogo de tipos de incidencia](imagenes/Lista-incidencia.png){#fig-lista-incidencias}
+
+Una vez registrada, la incidencia se incorpora automáticamente al historial cronológico del viaje y queda disponible para consulta tanto desde el detalle operativo como desde la vista del mapa, permitiendo dar continuidad al seguimiento hasta la conclusión del evento.
+
+![Viaje con incidencias](imagenes/Mapa-incidencia.png){#fig-lista-incidencias}
+
+## Filtrado de eventos por estado en el mapa
+Cuando un viaje registra múltiples transiciones o incidencias, es posible utilizar el botón **Filtros** para visualizar únicamente los eventos de un estado específico.
+Por ejemplo, si se selecciona el estado **En carga**, la línea de tiempo mostrará únicamente los eventos relacionados con esa etapa del viaje, facilitando el seguimiento de la operación y la localización de la unidad en el mapa.
+
+Esta función permite concentrarse en una fase específica del recorrido sin necesidad de revisar todos los eventos registrados.
+
+![Filtrado de eventos por estado del viaje](imagenes/Filtro-viajes-mapa.png){#fig-filtro-viajes-mapa}
+
+## Lista de Viajes
+
+La tabla principal muestra todos los viajes asignados al proveedor.
+
+![Tabla de viajes](imagenes/IMG-5.png){#fig-tabla-viajes}
+
+La información disponible incluye:
+- Referencia BSL.
+- Referencia BOL.
+- Referencia del cliente.
+- Cliente.
+- Origen.
+- Destino.
+- Identificador del contenedor.
+- Información de temperatura (cuando aplique).
+- Tiempo estimado de arribo.
+- Estado actual del viaje.
+
 
 ## Búsqueda y Filtrado de Viajes
 
-![Figura 13. Búsqueda y filtrado de viajes](imagenes/IMG-3.png){#fig-busqueda-filtrado-viajes}
+![Búsqueda y filtrado de viajes](imagenes/IMG-3.png){#fig-busqueda-filtrado-viajes}
 
 La parte superior de la pantalla cuenta con herramientas para localizar información de manera rápida:
-
 - Búsqueda por número de referencia.
 - Filtros por cliente.
 - Filtros por origen.
@@ -26,7 +151,7 @@ La parte superior de la pantalla cuenta con herramientas para localizar informac
 
 ## Filtros por Estado
 
-![Figura 14. Filtros rápidos](imagenes/IMG-4.png){#fig-filtros-rapidos}
+![Filtros rápidos](imagenes/IMG-4.png){#fig-filtros-rapidos}
 
 El sistema muestra diferentes estados de viaje mediante controles identificados con un nombre y un contador. El número mostrado indica la cantidad de viajes que pertenecen a cada categoría.
 
@@ -40,28 +165,9 @@ Para eliminar el filtro:
 - Seleccione nuevamente el mismo estado.
 - La lista completa de viajes volverá a mostrarse.
 
-## Lista de Viajes
-
-La tabla principal muestra todos los viajes asignados al proveedor.
-
-![Figura 15. Tabla de viajes](imagenes/IMG-5.png){#fig-tabla-viajes}
-
-La información disponible incluye:
-
-- Referencia BSL.
-- Referencia BOL.
-- Referencia del cliente.
-- Cliente.
-- Origen.
-- Destino.
-- Identificador del contenedor.
-- Información de temperatura (cuando aplique).
-- Tiempo estimado de arribo.
-- Estado actual del viaje.
-
 ### Indicadores de Estado
 
-![Figura 16. Indicadores de estado](imagenes/IMG-6.png){#fig-indicadores-estado}
+![Indicadores de estado](imagenes/IMG-6.png){#fig-indicadores-estado}
 
 Las filas pueden mostrar diferentes colores e íconos para indicar la condición del viaje.
 
@@ -92,54 +198,104 @@ Permite visualizar el recorrido y los eventos asociados al viaje dentro de la pe
 
 Abre la vista detallada del viaje con toda la información relacionada.
 
-![Figura 17. Vista detalle del viaje](imagenes/IMG-6.-Vista.png){#fig-vista-detalle-viaje}
+![Vista detalle del viaje](imagenes/IMG-6.-Vista.png){#fig-vista-detalle-viaje}
 
 Dentro de los detalles del viaje es posible visualizar toda la información relacionada, así como las diferentes cargas que tiene ese viaje, en caso de que aplique.
 
-## Descargar CI
+## Editar proveedor
+Durante la operación de un viaje puede requerirse un cambio de proveedor de transporte, ya sea por una reasignación operativa o porque el proveedor original no pudo continuar con la ruta. Esta funcionalidad permite actualizar dicha información sin afectar el resto de los datos del viaje.
 
+![Editar proveedor](imagenes/Editar-proveedor.png){#fig-editar-proveedor}
+
+Al hacer clic en **Editar proveedor**, se abrirá un modal donde es posible realizar el ajuste:
+
+1. Seleccione el **proveedor de transporte** correspondiente del listado desplegable.
+2. Si el mismo proveedor también será responsable de la carga, active la casilla **Establecer también como proveedor de carga**, evitando así configurarlo de forma independiente.
+3. Seleccione el **vehículo** asignado a la operación.
+4. Seleccione el **operador** correspondiente.
+5. De ser necesario, capture un **comentario interno** (opcional) para dar contexto adicional sobre el cambio.
+6. Seleccione **Guardar Cambios** para confirmar la actualización.
+
+### Desacoplar tracto
+Esta opción permite liberar el vehículo (tracto) asignado sin eliminar el resto de la información del proveedor, resultando útil cuando la unidad debe reasignarse a otra operación de forma temporal.
+
+1. Seleccione **Desacoplar Tracto**.
+2. El sistema libera el vehículo, conservando el resto del registro del proveedor.
+
+### Eliminar proveedor
+Cuando el proveedor ya no tiene relación con la operación, es posible removerlo por completo.
+
+1. Seleccione **Eliminar Proveedor**.
+2. Confirme la acción cuando el sistema lo solicite.
+
+Esta acción es definitiva y debe utilizarse únicamente cuando se confirme que el proveedor no será requerido nuevamente en esta carga.
+
+## Descargar CI
 Al seleccionar esta opción se descargará un archivo PDF correspondiente a la carta de instrucciones, donde se detallan los datos de identificación del viaje: su punto de carga, la descripción de la carga, la ruta del viaje, así como su origen y destino.
 
-![Figura 18. Carta de instrucciones](imagenes/IMG-7.png){#fig-carta-instrucciones}
+::: {.callout-important}
+La información contenida en esta carta representa el contenido oficial autorizado que debe transmitirse a los proveedores para la correcta ejecución del servicio.
+:::
+
+![Carta de instrucciones](imagenes/IMG-7.png){#fig-carta-instrucciones}
 
 ## Previaje
-
 Al seleccionar esta opción se abrirá un modal con toda la información correspondiente al previaje.
 
-![Figura 19. Previaje](imagenes/IMG-8.png){#fig-previaje}
+![Previaje](imagenes/IMG-8.png){#fig-previaje}
 
 ## Editar remolque
+Durante la operación de un viaje, puede ser necesario corregir la información de la carga asignada, ya sea porque el remolque no corresponde, el proveedor cambió, o el cliente solicitó un tipo de contenedor distinto. Esta funcionalidad permite realizar dicho ajuste sin necesidad de cancelar o volver a crear el viaje.
 
-Al hacer clic en esta opción se abrirá un modal donde es posible actualizar la información de la carga, siempre que el viaje no esté en tránsito.
+Al hacer clic en **Editar remolque** desde el detalle del viaje, se abrirá un modal donde es posible actualizar la información de la carga, siempre que el viaje no esté en tránsito. Una vez que la unidad inicia su recorrido, el sistema restringe esta edición para preservar la integridad del seguimiento.
 
-![Figura 20. Editar Remolque](imagenes/IMG-9.png){#fig-editar-remolque}
+![Editar Remolque](imagenes/IMG-9.png){#fig-editar-remolque}
+
+1. Seleccione el **proveedor de carga**, cuando la operación sea transferida a otro proveedor.
+2. Seleccione el **equipo** y el **remolque** correspondiente, si requiere asignar uno distinto del catálogo disponible.
+3. Ajuste el **tamaño de contenedor**, cuando la operación lo requiera.
+4. Seleccione **Guardar Cambios** para confirmar la actualización.
+
+### Desacoplar equipo
+Esta opción resulta útil cuando el equipo asignado necesita liberarse temporalmente, por ejemplo, para reasignarlo a otra operación.
+
+1. Seleccione **Desacoplar Equipo**.
+2. El sistema libera el remolque actual sin eliminar el registro de la carga, dejándolo disponible para asignar un nuevo equipo posteriormente.
+
+### Eliminar equipo
+Cuando el equipo ya no tiene relación con la operación (por baja definitiva o un error de asignación), es posible removerlo por completo.
+
+1. Seleccione **Eliminar Equipo**.
+2. Confirme la acción cuando el sistema lo solicite.
+
+A diferencia de "Desacoplar", esta acción es definitiva.
+
+![Editar remolque](imagenes/Editar-remolque.png){#fig-editar-remolque}
 
 ## Copiar información de carga
-
 Al hacer clic en esta opción se copiará en el portapapeles toda la información de la carga.
 
 ## Ver transiciones
-
 Es posible revisar las transiciones del viaje desde la opción **Ver transiciones** del apartado **Estado**. Al hacer clic en **Transiciones** se desplegará una pestaña con todos los cambios de estado de este viaje.
 
-![Figura 21. Transiciones](imagenes/IMG-70.png){#fig-transiciones}
+![Transiciones](imagenes/IMG-70.png){#fig-transiciones}
 
 Al mismo tiempo, en el mapa también pueden visualizarse junto con el trazo entre los puntos que recorrerá el viaje.
 
-![Figura 22. Mapa Transiciones](imagenes/IMG-71.png){#fig-mapa-transiciones}
+![Mapa Transiciones](imagenes/IMG-71.png){#fig-mapa-transiciones}
 
 ## Documentación
 
 Ingrese a la pestaña **Documentación** para consultar, agregar y descargar los documentos asociados a la carga. En esta sección podrá visualizar el tipo de documento, la fecha de registro, el responsable y la visibilidad asignada.
 
-![Figura 23. Documentación](imagenes/IMG-10.png){#fig-documentacion}
+![Documentación](imagenes/IMG-10.png){#fig-documentacion}
 
 ## Agregar documento
 
 1. Ingrese al detalle de la carga y seleccione la pestaña **Documentación**.
 2. Haga clic en el botón **+ Agregar documento**.
 
-![Figura 24. Agregar documento](imagenes/IMG-11.png){#fig-agregar-documento}
+![Agregar documento](imagenes/IMG-11.png){#fig-agregar-documento}
 
 3. En la ventana emergente, seleccione el tipo de documento que desea registrar.
 4. Haga clic en el área **Subir documento** para seleccionar el archivo desde su equipo.
@@ -153,7 +309,7 @@ En caso de no desear realizar la carga, haga clic en **Cancelar** o cierre la ve
 
 Ingrese a la pestaña **Servicios** para registrar y consultar los servicios adicionales relacionados con la carga. Desde esta sección podrá agregar nuevos servicios, adjuntar evidencias y consultar el costo acumulado.
 
-![Figura 25. Servicios](imagenes/IMG-12.png){#fig-servicios}
+![Servicios](imagenes/IMG-12.png){#fig-servicios}
 
 ## Agregar servicio
 
@@ -166,13 +322,13 @@ El sistema incorporará el nuevo registro al listado de servicios y actualizará
 
 Si no desea guardar la información, haga clic en **Cancelar** para cerrar la ventana sin registrar cambios.
 
-![Figura 26. Agregar Servicio](imagenes/IMG-13.png){#fig-agregar-servicio}
+![Agregar Servicio](imagenes/IMG-13.png){#fig-agregar-servicio}
 
 ## Gastos
 
 Ingrese a la pestaña **Gastos** para registrar y consultar los gastos generados durante la operación de la carga. Es posible capturar el tipo de gasto, la fecha de realización, adjuntar comprobantes y agregar comentarios internos.
 
-![Figura 27. Gastos](imagenes/IMG-14.png){#fig-gastos}
+![Gastos](imagenes/IMG-14.png){#fig-gastos}
 
 ## Agregar gasto
 
@@ -183,11 +339,11 @@ Ingrese a la pestaña **Gastos** para registrar y consultar los gastos generados
 
 Si no desea guardar los cambios, seleccione **Cancelar**.
 
-![Figura 28. Agregar gastos](imagenes/IMG-15.png){#fig-agregar-gastos}
+![Agregar gastos](imagenes/IMG-15.png){#fig-agregar-gastos}
 
 ## Facturas
 
-![Figura 29. Facturas](imagenes/IMG-16.png){#fig-facturas}
+![Facturas](imagenes/IMG-16.png){#fig-facturas}
 
 Ingrese a la pestaña **Facturas** para consultar las facturas vinculadas a la carga. Desde esta sección podrá visualizar la información registrada y descargar los documentos cuando se encuentren disponibles.
 
@@ -195,7 +351,7 @@ Ingrese a la pestaña **Facturas** para consultar las facturas vinculadas a la c
 
 Para consultar el historial de un viaje, ingrese al detalle del viaje y seleccione la pestaña **Historial**.
 
-![Figura 30. Historial](imagenes/IMG-17.png){#fig-historial}
+![Historial](imagenes/IMG-17.png){#fig-historial}
 
 En esta sección podrá visualizar el registro de todas las acciones y modificaciones realizadas sobre el viaje desde su creación. Cada registro muestra el usuario responsable, la fecha y hora en que se realizó la acción y el tipo de modificación efectuada.
 
@@ -207,18 +363,35 @@ Utilice esta sección para dar seguimiento a las actualizaciones del viaje, vali
 
 Ingrese a la pestaña **Puntos de control** para consultar el seguimiento de la carga durante su recorrido. Aquí podrá visualizar los eventos registrados y el avance de la operación conforme se actualiza el viaje.
 
-![Figura 31. Puntos de control](imagenes/IMG-18.png){#fig-puntos-control}
+![Puntos de control](imagenes/IMG-18.png){#fig-puntos-control}
 
 ## Agregar punto de control
 
 1. Seleccione **Agregar puntos de control**. Se abrirá una pestaña donde deberá ingresar la dirección y el sentido (**Entrada** o **Salida**).
 
-![Figura 32. Agregar puntos de control](imagenes/IMG-19.png){#fig-agregar-puntos-control}
+![Agregar puntos de control](imagenes/IMG-19.png){#fig-agregar-puntos-control}
 
 2. Seleccione la acción correspondiente: **Punto de control alcanzado**, **Transición en Carga**, **Transición en tránsito**, **Transición en Destino**, **Transición a Conciliado**, entre otras.
 3. Seleccione **Agregar** y el registro se mostrará en la tabla.
 
 Para eliminar un registro de punto de control, seleccione el **ícono de bote de basura** ubicado al final de cada registro.
+
+### Rearmar puntos de control
+
+En ocasiones, una unidad puede pasar cerca de una geocerca sin que ese paso represente realmente la llegada al punto correspondiente. En estos casos, el sistema puede registrar una transición de forma anticipada o incorrecta, ya que detecta el cruce por la geocerca aunque la unidad aún no haya llegado a su destino real.
+
+La opción **Rearmar** permite corregir esta situación, habilitando nuevamente los puntos de control para que puedan ser detectados al momento en que la unidad realmente cruce la geocerca correspondiente.
+
+1. Ingrese a la pestaña **Puntos de control** dentro del detalle del viaje.
+2. Seleccione el botón **Rearmar**.
+3. El sistema vuelve a habilitar los puntos de control, permitiendo que la próxima vez que la unidad entre a la geocerca correspondiente, se registre la transición correctamente (por ejemplo, marcando nuevamente el viaje **En Carga**).
+
+![Rearmar puntos de control](imagenes/Rearmar.png){#fig-rearmar-puntos-control}
+
+::: {.callout-important}
+
+Utilice esta función únicamente cuando identifique que una transición se registró de forma anticipada o incorrecta debido a un cruce no real por la geocerca.
+:::
 
 ## Descargar reporte de viaje
 
@@ -226,11 +399,23 @@ En la sección de estadísticas y detalles de carga podrá descargar un reporte 
 
 Seleccione **Descargar reporte**; el sistema abrirá otra ventana del navegador con el reporte en PDF, donde podrá descargarlo o imprimirlo.
 
-![Figura 33. Reporte de Viaje](imagenes/IMG-20.png){#fig-reporte-viaje}
+::: {.callout-important}
+La información contenida en este reporte constituye el contenido oficial autorizado para ser transmitido a los clientes. Verifique que los datos mostrados sean correctos antes de compartir el documento, ya que este reporte puede utilizarse como referencia formal de la operación.
+:::
+
+![Reporte de Viaje](imagenes/IMG-20.png){#fig-reporte-viaje}
+
+## Tipos de Operación: Viaje y Referencia
+El sistema permite registrar dos tipos de operaciones desde el módulo de Viajes: **viajes** y **referencias**. Aunque ambos se crean desde el mismo lugar, cada uno cumple un propósito distinto dentro de la operación logística:
+
+- **Viaje**: operación de transporte que cuenta con rastreo y seguimiento del GPS de la unidad, y que transita a través de todas las etapas operativas del sistema (previaje, pre-programación, tránsito, entrega, entre otras).
+- **Referencia**: registro de servicios adicionales que no requieren seguimiento operativo, tales como venta de seguros, venta de custodia o venta de fumigación.
+
+La operación debe registrarse como **Viaje** cuando requiera monitoreo y seguimiento de la unidad a lo largo de su recorrido, y como **Referencia** cuando se trate únicamente de un servicio complementario sin necesidad de rastreo.
 
 ## Crear Viaje
 
-![Figura 34. Crear Viaje](imagenes/IMG-72.png){#fig-crear-viaje-72}
+![Crear Viaje](imagenes/IMG-72.png){#fig-crear-viaje-72}
 
 1. Seleccione **Crear**.
 2. Seleccione **Crear viaje**.
@@ -255,7 +440,7 @@ Seleccione **Descargar reporte**; el sistema abrirá otra ventana del navegador 
 4. Si el origen o destino no existe, seleccione **Agregar Origen** o **Agregar Destino** para registrarlo.
 5. Seleccione **Crear Viaje** para guardar el registro.
 
-![Figura 35. Crear viaje](imagenes/IMG-73.png){#fig-crear-viaje}
+![Crear viaje](imagenes/IMG-73.png){#fig-crear-viaje}
 
 ### Campos Obligatorios
 
@@ -268,11 +453,13 @@ Seleccione **Descargar reporte**; el sistema abrirá otra ventana del navegador 
 | **Tipo de carga** | Sí |
 | **Fecha de carga** | Sí |
 
-**Nota:** los campos **ETA**, **Pedimento**, **Temperatura**, **Referencia BSL**, **Referencia del cliente** y **Requerimientos de transporte** son opcionales y dependerán de la operación a realizar.
+::: {.callout-important}
+Los campos **ETA**, **Pedimento**, **Temperatura**, **Referencia BSL**, **Referencia del cliente** y **Requerimientos de transporte** son opcionales y dependerán de la operación a realizar.
+:::
 
 ## Crear Referencia
 
-![Figura 36. Crear Referencia](imagenes/IMG-72.png){#fig-crear-referencia-72}
+![Crear Referencia](imagenes/IMG-72.png){#fig-crear-referencia-72}
 
 1. Seleccione **Crear Referencia**.
 2. Capture los siguientes datos:
@@ -285,13 +472,13 @@ Seleccione **Descargar reporte**; el sistema abrirá otra ventana del navegador 
 3. Verifique el costo y precio calculados o asignados para el servicio.
 4. Seleccione **Crear** para guardar el registro.
 
-![Figura 37. Crear referencia](imagenes/IMG-22.png){#fig-crear-referencia}
+![Crear referencia](imagenes/IMG-22.png){#fig-crear-referencia}
 
 ## Vista GPS
 
-![Figura 38. Vista GPS](imagenes/IMG-23.png){#fig-vista-gps}
-
 La Vista GPS permite monitorear en tiempo real las unidades asociadas a los viajes registrados en el sistema. Desde esta pantalla es posible consultar el estado de conexión del dispositivo GPS, la ubicación reportada, la temperatura de la carga y la última actualización recibida.
+
+![Vista GPS](imagenes/IMG-23.png){#fig-vista-gps}
 
 ## Acceso a la Vista GPS
 
@@ -303,22 +490,17 @@ La Vista GPS permite monitorear en tiempo real las unidades asociadas a los viaj
 
 Para cada viaje, la vista presenta los siguientes datos:
 
-- Semáforo: indica el estado de comunicación del GPS.
-- Referencia BSL/BOL: identificador del viaje o embarque.
-- Proveedor: empresa responsable del servicio de transporte.
-- Equipo: unidad y remolque asociados al viaje.
-- Última actualización: fecha y hora de la última información recibida desde el GPS.
-- Temperatura: temperatura reportada por el dispositivo, así como la temperatura requerida para la carga.
-- Ubicación: última ubicación reportada por la unidad.
-- Mapa: permite visualizar la posición de la unidad en el mapa.
+**Semáforo:** indica el estado de comunicación del GPS.
+**Referencia BSL/BOL:** identificador del viaje o embarque.
+**Proveedor:** empresa responsable del servicio de transporte.
+**Equipo:** unidad y remolque asociados al viaje.
+**Última actualización**: fecha y hora en que cada equipo (tracto y remolque) envió su última señal al sistema. Dado que el tracto y el remolque pueden contar con dispositivos GPS independientes, es común observar horarios distintos entre ambos, ya que cada uno transmite su señal de forma independiente.
+**Temperatura:** temperatura reportada por el dispositivo, así como la temperatura requerida para la carga.
+**Ubicación:** última ubicación reportada por la unidad.
+**Mapa:** permite visualizar la posición de la unidad en el mapa.
 
 ### Simbología
-
-| Estado | Descripción |
-| --- | --- |
-| 🔴 Desconectado | El sistema no recibe información del dispositivo GPS. |
-| 🟠 Alerta de señal | La comunicación con el GPS presenta incidencias o retrasos. |
-| 🟢 En línea | El GPS está transmitiendo información correctamente. |
+![Simbología](imagenes/Simbología.png){#fig-simbologia width=100%}
 
 ### Funcionalidades disponibles
 
@@ -334,7 +516,7 @@ Para cada viaje, la vista presenta los siguientes datos:
 3. Revise la última ubicación reportada y la fecha de actualización.
 4. Seleccione el botón **Mapa** para visualizar la ubicación exacta de la unidad.
 
-![Figura 39. Vista GPS](imagenes/IMG-24.png){#fig-vista-gps-consulta}
+![Vista GPS](imagenes/IMG-24.png){#fig-vista-gps-consulta}
 
 La Vista GPS permite conocer el estado operativo de las unidades, verificar su ubicación actual y monitorear variables de seguimiento como la temperatura y la comunicación con los dispositivos GPS asociados al viaje.
 
@@ -344,21 +526,41 @@ La opción **Unir en Full** permite agrupar dos o más cargas compatibles en un 
 
 Esta funcionalidad se utiliza cuando varias cargas pueden transportarse juntas sin afectar la operación o las condiciones requeridas para su traslado.
 
+## Criterios operativos para **Unir en Full**
+
+La opción **Unir en Full** permite consolidar dos o más cargas en un mismo viaje con el propósito de optimizar la utilización de la unidad de transporte y mejorar la eficiencia operativa. Esta funcionalidad debe utilizarse únicamente cuando las cargas sean compatibles y puedan compartir el mismo recorrido sin afectar la operación logística.
+
+Antes de realizar la consolidación, verifique que se cumplan los siguientes criterios operativos:
+
+- Las cargas son compatibles entre sí y pueden transportarse conjuntamente.
+- El origen y el destino son compatibles con la ruta planificada del viaje.
+- La capacidad de la unidad es suficiente para transportar la totalidad de las cargas, considerando peso, volumen y restricciones operativas.
+- Las condiciones de transporte requeridas (por ejemplo, temperatura, tipo de unidad o manejo especial) son iguales o compatibles para todas las cargas.
+- La consolidación no compromete los tiempos de entrega establecidos con los clientes.
+- Todas las cargas pueden administrarse como parte de un mismo recorrido operativo.
+
+Una vez realizada la unión, las cargas quedarán integradas en un único viaje y compartirán la misma unidad de transporte, el seguimiento operativo, los eventos registrados durante el trayecto y el proceso de monitoreo hasta la finalización del viaje.
+
+::: {.callout-important}
+La opción **Unir en Full** debe utilizarse únicamente cuando exista certeza de que la consolidación de cargas no generará desviaciones en la ruta, incumplimientos en los tiempos de entrega, sobrecarga de la unidad o riesgos para la integridad de la mercancía. Antes de confirmar la operación, es responsabilidad del usuario validar que se cumplen los criterios operativos definidos por la organización.
+:::
+## Procedimiento
+
 1. Seleccione **Unir en Full**.
 
-![Figura 40. Unir en Full](imagenes/IMG-74.png){#fig-unir-full-74}
+![Unir en Full](imagenes/IMG-74.png){#fig-unir-full-74}
 
 2. Seleccione los viajes que desea consolidar marcando la casilla de verificación correspondiente.
 
-![Figura 41. Unir en Full](imagenes/IMG-25.png){#fig-unir-full}
+![Unir en Full](imagenes/IMG-25.png){#fig-unir-full}
 
 3. Seleccione **Unir Seleccionados**.
 
-![Figura 42. Unir en Full seleccionados](imagenes/IMG-26.png){#fig-unir-full-seleccionados}
+![Unir en Full seleccionados](imagenes/IMG-26.png){#fig-unir-full-seleccionados}
 
 4. Verifique la información de los viajes seleccionados.
 
-![Figura 43. Unir en Full (detalles)](imagenes/IMG-75.png){#fig-unir-full-detalles}
+![Unir en Full (detalles)](imagenes/IMG-75.png){#fig-unir-full-detalles}
 
 5. Si es necesario, seleccione **Cancelar** para excluir algún viaje de la consolidación.
 6. Seleccione **Unir en Full** para confirmar la consolidación de los viajes.

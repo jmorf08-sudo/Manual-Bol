@@ -1,18 +1,27 @@
-## Requisitos de acceso
+# Requisitos de acceso
+Para acceder al Sistema BOL es necesario contar con un usuario y contraseña previamente asignados por el administrador del sistema. Asimismo, se recomienda utilizar un navegador web actualizado y disponer de una conexión estable a Internet para garantizar el correcto funcionamiento de la plataforma.
 
 ## Inicio de Sesión
 
-1. Ingrese a la URL del sistema.
-2. Capture correo electrónico y contraseña.
-3. Seleccione **Ingresar**.
+Para ingresar al Sistema BOL, realice los siguientes pasos:
 
-![Figura 1. Inicio de Sesión](imagenes/IMG-1.png){#fig-inicio-sesion}
+1. Abra el navegador web de su preferencia.
+2. Ingrese la URL del Sistema BOL.
+3. Capture su **correo electrónico** y **contraseña** en los campos correspondientes.
+4. Seleccione el botón **Ingresar**.
+5. Una vez validadas las credenciales, el sistema mostrará la pantalla principal con los módulos disponibles de acuerdo con los permisos asignados a su perfil de usuario.
+
+![Pantalla de Inicio de Sesión.](imagenes/IMG-1.png){#fig-inicio-sesion fig-align="center"}
 
 ## Recomendación de Configuración: Doble Pantalla
 
-Para un aprovechamiento óptimo del sistema BOL, se recomienda utilizar una configuración de **dos pantallas**:
+Con el propósito de optimizar la operación del Sistema BOL y facilitar el monitoreo de las unidades en tiempo real, se recomienda utilizar una configuración de **dos pantallas**.
 
-- **Pantalla principal**: destinada al uso general del sistema (módulos de Previajes, pre-programación, Viajes, Catálogos, Dashboard, etc.).
-- **Pantalla secundaria**: destinada a la pestaña de mapa, donde se visualizan en tiempo real las ubicaciones, transiciones, trazos y movimientos de las unidades.
+- **Pantalla principal:** destinada a la operación general del sistema, permitiendo gestionar módulos como **Previajes, Preprogramación, Viajes, Catálogos, Dashboard, Liquidaciones, Configuración** y demás funcionalidades disponibles.
 
-Esta configuración permite dar seguimiento simultáneo a la operación general del sistema y al monitoreo geográfico de los viajes, sin necesidad de alternar constantemente entre pestañas.
+- **Pantalla secundaria:** destinada exclusivamente a la visualización del **Mapa**, donde se muestran en tiempo real la ubicación de las unidades, recorridos, trazos, transiciones, paradas y demás eventos relacionados con cada viaje.
+
+#pagebreak()
+Esta configuración permite consultar simultáneamente la información operativa y el monitoreo geográfico de las unidades, reduciendo la necesidad de alternar entre ventanas y mejorando la eficiencia en el seguimiento de las operaciones logísticas.
+
+![Configuración recomendada de doble pantalla para la operación del Sistema BOL.](imagenes/IMG-95.png){#fig-doble-pantalla fig-align="center"}

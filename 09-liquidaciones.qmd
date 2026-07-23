@@ -7,7 +7,7 @@ El módulo Liquidaciones permite consultar los movimientos registrados de las un
 
 Además, desde este módulo es posible buscar información, filtrar los registros por un rango de fechas y consultar el detalle de cada movimiento.
 
-![Figura 75. Liquidaciones](imagenes/IMG-55.png){#fig-liquidaciones}
+![Liquidaciones](imagenes/IMG-55.png){#fig-liquidaciones}
 
 ## Consultar consumo de combustible
 
@@ -37,7 +37,7 @@ Además, desde este módulo es posible buscar información, filtrar los registro
    - Gasolinera.
    - Folio de venta.
 
-![Figura 76. Detalle del consumo](imagenes/IMG-56.png){#fig-detalle-consumo}
+![Detalle del consumo](imagenes/IMG-56.png){#fig-detalle-consumo}
 
 ### Registrar consumo de combustible
 
@@ -52,15 +52,15 @@ Opciones adicionales disponibles en esta ventana:
 
 - Para revisar cargas anteriores: seleccione el botón **Historial** para consultar las importaciones masivas que se han realizado previamente en el sistema.
 
-![Figura 77. Historial de importaciones](imagenes/IMG-57.png){#fig-historial-importaciones}
+![Historial de importaciones](imagenes/IMG-57.png){#fig-historial-importaciones}
 
 - Para segmentar los registros de la tabla: seleccione el botón **Filtros** si requiere buscar consumos por operador o rango de fechas específico.
 
-![Figura 78. Filtros (Consumos de combustible)](imagenes/IMG-58.png){#fig-filtros-consumo-combustible}
+![Filtros (Consumos de combustible)](imagenes/IMG-58.png){#fig-filtros-consumo-combustible}
 
 ## Consultar cruces de casetas
 
-![Figura 79. Cruces de casetas](imagenes/IMG-59.png){#fig-cruces-casetas}
+![Cruces de casetas](imagenes/IMG-59.png){#fig-cruces-casetas}
 
 1. Seleccione la pestaña **Cruces de Casetas**. Aquí se muestran todos los cruces de peaje registrados, con las siguientes columnas:
    - Fecha.
@@ -74,7 +74,7 @@ Opciones adicionales disponibles en esta ventana:
    - Consecutivo.
 2. Busque un registro (opcional) utilizando el campo **Buscar** o el botón **Filtros** para localizar un cruce específico.
 
-![Figura 81. Filtros cruces de caseta](imagenes/IMG-62.png){#fig-filtros-cruces-caseta}
+![Filtros cruces de caseta](imagenes/IMG-62.png){#fig-filtros-cruces-caseta}
 
 
 3. Seleccione un registro de la lista para consultar el detalle. En el panel derecho se mostrará la información detallada del cruce, como:
@@ -90,7 +90,7 @@ Opciones adicionales disponibles en esta ventana:
    - Fecha de aplicación.
    - Consecutivo.
 
-![Figura 80. Detalle del cruce de caseta](imagenes/IMG-60.png){#fig-detalle-cruce-caseta}
+![Detalle del cruce de caseta](imagenes/IMG-60.png){#fig-detalle-cruce-caseta}
 
 ### Registrar cruces de casetas
 
@@ -99,7 +99,7 @@ Opciones adicionales disponibles en esta ventana:
 3. Seleccione el botón **Continuar** una vez que el archivo se haya cargado correctamente en el recuadro.
 4. Espere a que el sistema procese la información. Al finalizar, los cruces importados estarán disponibles en el listado del módulo.
 
-![Figura 82. Importar cruces de caseta](imagenes/IMG-61.png){#fig-importar-cruces-caseta}
+![Importar cruces de caseta](imagenes/IMG-61.png){#fig-importar-cruces-caseta}
 
 Para cancelar el proceso, seleccione el botón **Cancelar** si desea cerrar la ventana sin subir ninguna información.
 

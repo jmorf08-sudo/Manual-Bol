@@ -1,10 +1,13 @@
 # Módulo de Previajes
 
-![Figura 2. Módulo previajes](imagenes/IMG-27.png){#fig-modulo-previajes}
-
 El módulo Previajes se utiliza para recibir, revisar y preparar solicitudes de transporte antes de convertirlas en viajes operativos.
+![Módulo previajes](imagenes/IMG-27.png){#fig-modulo-previajes}
 
-Aquí se muestran las referencias enviadas por el cliente o capturadas previamente, con información como cliente, mercancía, origen, destino y fecha estimada. Antes de que un viaje pueda ser programado y asignado a una unidad, debe pasar por este proceso de validación.
+Aquí se muestran los previajes provenientes de **RECO**, el sistema utilizado para la gestión de importaciones. Esta información es enviada por el cliente o capturada previamente en dicho sistema e incluyen información como el cliente, la mercancía, el origen, el destino y la fecha estimada del servicio.
+
+Los previajes **no pueden ser capturados manualmente en BOL**, ya que son generadas y administradas desde RECO. BOL únicamente recibe esta información para continuar con el proceso operativo.
+
+Antes de que un viaje pueda ser programado y asignado a una unidad de transporte, el previaje debe pasar por este proceso de edición (en caso de que aplique) y validación, garantizando que la información recibida sea correcta y esté disponible para la operación.
 
 ## Funciones principales
 
@@ -16,7 +19,7 @@ Aquí se muestran las referencias enviadas por el cliente o capturadas previamen
 
 ## Confirmar Previajes
 
-![Figura 3. Confirmar previaje](imagenes/IMG-28.png){#fig-confirmar-previaje}
+![Confirmar previaje](imagenes/IMG-28.png){#fig-confirmar-previaje}
 
 1. Ingrese al módulo **Previajes**.
 2. Localice los previajes que desea confirmar utilizando la barra de búsqueda o los filtros disponibles.
@@ -37,7 +40,7 @@ Aquí se muestran las referencias enviadas por el cliente o capturadas previamen
 6. Si el cliente no existe en el catálogo, seleccione **Crear este Cliente** para registrarlo.
 7. Seleccione **Confirmar Viaje y Continuar** para guardar el viaje y continuar con el siguiente previaje.
 
-![Figura 4. Confirmar previajes](imagenes/IMG-76.png){#fig-confirmar-previajes-76}
+![Confirmar previajes](imagenes/IMG-76.png){#fig-confirmar-previajes-76}
 
 8. Repita el proceso hasta confirmar todos los previajes seleccionados.
 
@@ -58,10 +61,10 @@ Desde esta ventana es posible realizar ajustes sobre los previajes previamente c
 2. Actualice la información deseada en el formulario.
 3. Seleccione **Guardar cambios**.
 
-![Figura 5. Editar previaje](imagenes/IMG-29.png){#fig-editar-previaje}
+![Editar previaje](imagenes/IMG-29.png){#fig-editar-previaje}
 
 ## Detalle de previaje
 
 Esta vista muestra la información detallada relacionada con el previaje seleccionado.
 
-![Figura 6. Detalle del previaje](imagenes/IMG-77.png){#fig-detalle-previaje}
+![Detalle del previaje](imagenes/IMG-77.png){#fig-detalle-previaje}

@@ -2,7 +2,7 @@
 
 El módulo Catálogos permite administrar la información base utilizada por el sistema para la operación diaria. Desde esta sección es posible crear, consultar y mantener actualizados los registros que posteriormente serán utilizados durante la creación y gestión de los viajes.
 
-![Figura 44. Catálogos](imagenes/IMG-34.png){#fig-catalogos}
+![Catálogos](imagenes/IMG-34.png){#fig-catalogos}
 
 Los catálogos disponibles son:
 
@@ -18,7 +18,7 @@ Los catálogos disponibles son:
 
 El catálogo de Usuarios permite administrar las cuentas de acceso al sistema, asignando un rol a cada usuario para definir los permisos y funcionalidades disponibles.
 
-![Figura 45. Usuarios](imagenes/IMG-35.png){#fig-usuarios}
+![Usuarios](imagenes/IMG-35.png){#fig-usuarios}
 
 ### Crear Usuario
 
@@ -32,28 +32,28 @@ El catálogo de Usuarios permite administrar las cuentas de acceso al sistema, a
    - **Confirmación de contraseña**.
 4. Seleccione **Crear Usuario** para guardar el registro.
 
-![Figura 46. Nuevo usuario](imagenes/IMG-36.png){#fig-nuevo-usuario}
+![Nuevo usuario](imagenes/IMG-36.png){#fig-nuevo-usuario}
 
 ### Funcionalidades disponibles
 
 - Buscar usuario: permite localizar un usuario por nombre mediante la barra de búsqueda.
 - Filtros: permite aplicar criterios para localizar usuarios específicos.
 
-![Figura 47. Filtro usuarios](imagenes/IMG-37.png){#fig-filtro-usuarios}
+![Filtro usuarios](imagenes/IMG-37.png){#fig-filtro-usuarios}
 
 - Información del usuario: al seleccionar un usuario, el sistema muestra sus datos generales, como nombre, correo electrónico y rol.
 
-![Figura 48. Información del usuario](imagenes/IMG-37.png){#fig-info-usuario}
+![Información del usuario](imagenes/IMG-37.png){#fig-info-usuario}
 
 - Estado del usuario: permite identificar si el usuario se encuentra **Activo** o **Inactivo**.
 
-![Figura 49. Estado del usuario](imagenes/IMG-78.png){#fig-usuario-activo}
+![Estado del usuario](imagenes/IMG-78.png){#fig-usuario-activo}
 
 ## Clientes
 
 El catálogo de Clientes permite administrar la información de las empresas que contratan los servicios de transporte. Los clientes registrados podrán ser seleccionados durante la creación de previajes, viajes y demás procesos operativos del sistema.
 
-![Figura 50. Clientes](imagenes/IMG-39.png){#fig-clientes}
+![Clientes](imagenes/IMG-39.png){#fig-clientes}
 
 ### Funcionalidades disponibles
 
@@ -67,7 +67,7 @@ El catálogo de Clientes permite administrar la información de las empresas que
 
 ### Información del cliente
 
-![Figura 51. Información del cliente](imagenes/IMG-41.png){#fig-info-cliente}
+![Información del cliente](imagenes/IMG-41.png){#fig-info-cliente}
 
 Al seleccionar un cliente, el sistema muestra la siguiente información:
 
@@ -92,13 +92,13 @@ Al seleccionar un cliente, el sistema muestra la siguiente información:
 4. Si desea que los previajes del cliente no sean visibles, active la opción **Ocultar pre-viajes de cliente**.
 5. Seleccione **Crear Cliente** para guardar el registro.
 
-![Figura 52. Nuevo cliente](imagenes/IMG-40.png){#fig-nuevo-cliente}
+![Nuevo cliente](imagenes/IMG-40.png){#fig-nuevo-cliente}
 
 ## Proveedores
 
 El catálogo de Proveedores permite administrar la información de las empresas proveedoras que participan en la operación logística dentro del sistema BOL. Los proveedores registrados podrán utilizarse durante la asignación de viajes, administración de operadores, equipos y demás procesos operativos del sistema.
 
-![Figura 53. Proveedores](imagenes/IMG-42.png){#fig-proveedores}
+![Proveedores](imagenes/IMG-42.png){#fig-proveedores}
 
 ### Funcionalidades disponibles
 
@@ -113,7 +113,7 @@ El catálogo de Proveedores permite administrar la información de las empresas 
 
 ### Información del proveedor
 
-![Figura 54. Información del proveedor](imagenes/IMG-44.png){#fig-info-proveedor}
+![Información del proveedor](imagenes/IMG-44.png){#fig-info-proveedor}
 
 Al seleccionar un proveedor, el sistema muestra la siguiente información:
 
@@ -126,7 +126,7 @@ Al seleccionar un proveedor, el sistema muestra la siguiente información:
 
 ### Más detalles del proveedor
 
-![Figura 55. Información del proveedor (Ver más)](imagenes/IMG-45.png){#fig-info-proveedor-ver-mas}
+![Información del proveedor (Ver más)](imagenes/IMG-45.png){#fig-info-proveedor-ver-mas}
 
 Esta sección permite consultar y gestionar el expediente digital, el estatus operativo y el rendimiento comercial de un proveedor de transporte específico. Permite monitorear sus costos, viajes asignados, tipos de unidades que maneja, incidencias registradas y su tabulador de precios acordado.
 
@@ -134,7 +134,7 @@ Esta sección permite consultar y gestionar el expediente digital, el estatus op
 
 Para ver las diferentes categorías del proveedor, seleccione las pestañas **General**, **Operadores** o **Equipos** en la esquina superior derecha para alternar entre sus datos globales, su personal o sus vehículos.
 
-![Figura 56. Información del proveedor (detalles-general)](imagenes/IMG-46.png){#fig-info-proveedor-detalles-general}
+![Información del proveedor (detalles-general)](imagenes/IMG-46.png){#fig-info-proveedor-detalles-general}
 
 - Para actualizar el expediente o contacto del proveedor: seleccione el botón **Editar Información** (esquina superior izquierda) para modificar datos como teléfono, placas o tipo de servicio.
 - Para filtrar el historial por fechas: seleccione la opción **Año** o **Mes/Año** en la parte superior central para actualizar las métricas de viajes y la gráfica de incidencias según el período que necesite revisar.
@@ -154,7 +154,7 @@ Esta pestaña permite gestionar de forma individual a los choferes asignados por
 
 #### Equipos
 
-![Figura 57. Información del proveedor (detalles-equipos)](imagenes/IMG-47.png){#fig-info-proveedor-detalles-equipos}
+![Información del proveedor (detalles-equipos)](imagenes/IMG-47.png){#fig-info-proveedor-detalles-equipos}
 
 Esta pestaña permite registrar y supervisar de forma individual las unidades de transporte (cajas refrigeradas, tractocamiones, plataformas, etc.) asignadas por el proveedor. Permite verificar las especificaciones técnicas del vehículo (capacidad, ejes, placas), validar los datos del seguro (póliza y vencimiento), controlar su disponibilidad operativa y monitorear su historial de rendimiento e incidencias.
 
@@ -177,7 +177,7 @@ El sistema abrirá la ventana **Registro de nuevo Proveedor**.
 6. Capture el nombre del **contacto principal**.
 7. Haga clic en **Crear proveedor**.
 
-![Figura 58. Nuevo proveedor](imagenes/IMG-43.png){#fig-nuevo-proveedor}
+![Nuevo proveedor](imagenes/IMG-43.png){#fig-nuevo-proveedor}
 
 El sistema registrará el proveedor y este aparecerá en el listado de proveedores.
 
@@ -193,7 +193,7 @@ El sistema abrirá la ventana para registrar la información del contacto.
 3. Capture la información solicitada.
 4. Guarde los cambios.
 
-![Figura 59. Nuevo contacto proveedores](imagenes/IMG-79.png){#fig-nuevo-contacto-proveedores}
+![Nuevo contacto proveedores](imagenes/IMG-79.png){#fig-nuevo-contacto-proveedores}
 
 El nuevo contacto quedará asociado al proveedor seleccionado.
 
@@ -209,7 +209,7 @@ El sistema mostrará únicamente los proveedores que coincidan con el criterio d
 2. Seleccione los criterios de búsqueda deseados.
 3. Aplique los filtros.
 
-![Figura 60. Filtro proveedores](imagenes/IMG-80.png){#fig-filtro-proveedores}
+![Filtro proveedores](imagenes/IMG-80.png){#fig-filtro-proveedores}
 
 El sistema actualizará el listado mostrando únicamente los proveedores que cumplan con los criterios seleccionados.
 
@@ -219,7 +219,7 @@ El catálogo de Tipos de Equipos permite administrar los diferentes equipos util
 
 ### Crear Tipo de Equipo
 
-![Figura 61. Tipos de equipos](imagenes/IMG-81.png){#fig-tipos-equipos}
+![Tipos de equipos](imagenes/IMG-81.png){#fig-tipos-equipos}
 
 1. Ingrese al módulo **Catálogos** y seleccione la pestaña **Tipos de Equipos**.
 2. Seleccione **Nuevo Tipo de Equipo**.
@@ -232,10 +232,11 @@ El catálogo de Tipos de Equipos permite administrar los diferentes equipos util
    - **Caso de uso**.
 4. Seleccione **Crear Equipo** para guardar el registro.
 
-![Figura 62. Nuevo equipo](imagenes/IMG-83.png){#fig-nuevo-equipo}
+![Nuevo equipo](imagenes/IMG-83.png){#fig-nuevo-equipo}
 
-**Nota:** las opciones **Transporte**, **Carga** y **Full** son configuraciones opcionales que permiten definir el uso del equipo dentro de la operación.
-
+::: {.callout-important}
+las opciones **Transporte**, **Carga** y **Full** son configuraciones opcionales que permiten definir el uso del equipo dentro de la operación.
+::: 
 ### Funcionalidades disponibles
 
 - Buscar tipos de equipo por nombre.
@@ -249,7 +250,7 @@ El catálogo de Tipos de Equipos permite administrar los diferentes equipos util
 
 El catálogo de Direcciones permite administrar las ubicaciones utilizadas durante la operación logística. Estas direcciones pueden clasificarse como Aduana, TIF u Otra, y serán utilizadas como puntos de origen o destino en los viajes.
 
-![Figura 63. Direcciones](imagenes/IMG-84.png){#fig-direcciones}
+![Direcciones](imagenes/IMG-84.png){#fig-direcciones}
 
 ### Crear Dirección
 
@@ -264,7 +265,7 @@ El catálogo de Direcciones permite administrar las ubicaciones utilizadas duran
 4. Seleccione la ubicación geográfica en el mapa para georreferenciar la dirección.
 5. Seleccione **Crear Dirección** para guardar el registro.
 
-![Figura 64. Nueva dirección](imagenes/IMG-86.png){#fig-nueva-direccion}
+![Nueva dirección](imagenes/IMG-86.png){#fig-nueva-direccion}
 
 La dirección queda registrada en el catálogo con su ubicación geográfica y estará disponible para ser utilizada como origen, destino o punto de referencia durante la creación y seguimiento de los viajes.
 
@@ -278,13 +279,16 @@ La dirección queda registrada en el catálogo con su ubicación geográfica y e
 - Editar la información de una dirección existente.
 - Activar o desactivar direcciones según sea necesario.
 
-**Nota:** al hacer clic en una dirección registrada y en el ícono del mapa, se abre una ventana con una previsualización de la ubicación.
-
+::: {.callout-important}
+Al hacer clic en una dirección registrada y en el ícono del mapa, se abre una ventana con una previsualización de la ubicación.
+::: 
 ## Rutas
 
-El catálogo de Rutas permite administrar las rutas utilizadas en la operación logística. Cada ruta relaciona una ciudad de origen con una ciudad de destino y almacena la distancia y el tiempo estimado de traslado, facilitando la planeación de los viajes.
+El catálogo de **Rutas** permite administrar las rutas utilizadas en la operación logística. Cada ruta relaciona una ciudad de origen con una ciudad de destino, almacenando la distancia y el tiempo estimado de traslado para facilitar la planeación de los viajes.
 
-![Figura 65. Rutas](imagenes/IMG-87.png){#fig-rutas}
+Además de apoyar la planificación, las rutas constituyen un elemento fundamental para el seguimiento operativo, ya que sirven como referencia durante el rastreo de las unidades. Esto permite comparar el recorrido esperado con la ubicación y trayectoria reportadas por el GPS, facilitando el monitoreo del avance del viaje y la identificación oportuna de posibles desviaciones, retrasos o incidencias durante la operación.
+
+![Rutas](imagenes/IMG-87.png){#fig-rutas}
 
 ### Crear Ruta
 
@@ -296,14 +300,14 @@ El catálogo de Rutas permite administrar las rutas utilizadas en la operación 
 6. Capture el **código de la ruta**.
 7. Seleccione **Crear Ruta** para guardar el registro.
 
-![Figura 66. Nueva ruta](imagenes/IMG-89.png){#fig-nueva-ruta}
+![Nueva ruta](imagenes/IMG-89.png){#fig-nueva-ruta}
 
 ### Funcionalidades disponibles
 
 - Buscar rutas registradas mediante la barra de búsqueda.
 - Aplicar filtros para localizar rutas específicas.
 
-![Figura 67. Filtros de rutas](imagenes/IMG-88.png){#fig-filtros-rutas}
+![Filtros de rutas](imagenes/IMG-88.png){#fig-filtros-rutas}
 
 - Registrar nuevas rutas.
 - Calcular automáticamente la distancia y el tiempo estimado entre dos ciudades.
@@ -315,13 +319,13 @@ El catálogo de Rutas permite administrar las rutas utilizadas en la operación 
 
 Al seleccionar una ruta y hacer clic en **Ver más**, el sistema abre una vista del mapa con los puntos disponibles de la ruta, donde es posible elegirlos y ordenarlos según la necesidad.
 
-![Figura 68. Más información de la ruta](imagenes/IMG-91.png){#fig-mas-info-ruta}
+![Más información de la ruta](imagenes/IMG-91.png){#fig-mas-info-ruta}
 
 ## Zonas de No Parar
 
 El módulo Zonas de No Parar permite administrar los tramos o zonas identificadas como de riesgo dentro de una ruta. Estas zonas sirven como referencia para alertar a los operadores sobre lugares donde se recomienda no realizar detenciones durante el trayecto.
 
-![Figura 69. Más información de rutas (Zonas de no parar)](imagenes/IMG-92.png){#fig-mas-info-rutas-zonas-no-parar}
+![Más información de rutas (Zonas de no parar)](imagenes/IMG-92.png){#fig-mas-info-rutas-zonas-no-parar}
 
 ### Crear Zona de No Parar
 

@@ -2,7 +2,7 @@
 
 El Módulo de Configuración concentra las opciones de administración de la cuenta del usuario, permitiendo gestionar aspectos relacionados con la seguridad y el acceso al sistema.
 
-![Figura 86. Módulo Configuración](imagenes/IMG-66.png){#fig-modulo-configuracion}
+![Módulo Configuración](imagenes/IMG-66.png){#fig-modulo-configuracion}
 
 ### Acceso
 
@@ -26,7 +26,7 @@ La opción **Cambiar contraseña** permite actualizar la contraseña de acceso a
    - **Confirmación de la nueva contraseña**.
 4. Haga clic en **Guardar**.
 
-![Figura 87. Cambiar contraseña](imagenes/IMG-69.png){#fig-cambiar-contrasena}
+![Cambiar contraseña](imagenes/IMG-69.png){#fig-cambiar-contrasena}
 
 El sistema validará la información y confirmará el cambio cuando el proceso concluya correctamente.
 
@@ -46,7 +46,7 @@ Ingrese una palabra clave en la barra **Buscar por categoría, nombre, acción..
 
 Seleccione el botón **+ Nuevo Rol** ubicado en la esquina superior derecha. En la ventana emergente, ingrese el nombre y la descripción correspondientes, y seleccione **Guardar Cambios**.
 
-![Figura 88. Registro nuevo rol](imagenes/IMG-68.png){#fig-registro-nuevo-rol}
+![Registro nuevo rol](imagenes/IMG-68.png){#fig-registro-nuevo-rol}
 
 ### Asignar o remover accesos
 

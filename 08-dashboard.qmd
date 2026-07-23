@@ -4,7 +4,7 @@ El Dashboard proporciona una vista ejecutiva y operativa de la información regi
 
 La información presentada en el Dashboard puede filtrarse por diferentes criterios para facilitar el análisis y la toma de decisiones.
 
-![Figura 70. Dashboard](imagenes/IMG-50.png){#fig-dashboard}
+![Dashboard](imagenes/IMG-50.png){#fig-dashboard}
 
 ### Funcionalidades disponibles
 
@@ -38,7 +38,7 @@ Haga clic en el botón **Exportar** ubicado en la parte superior derecha.
 
 ## Resumen Ejecutivo
 
-![Figura 71. Dashboard (Resumen ejecutivo)](imagenes/IMG-51.png){#fig-dashboard-resumen-ejecutivo}
+![Dashboard (Resumen ejecutivo)](imagenes/IMG-51.png){#fig-dashboard-resumen-ejecutivo}
 
 **Operaciones del período**
 
@@ -94,7 +94,7 @@ Muestra los clientes con mayor participación mediante un gráfico tipo Treemap,
 
 La pestaña **Análisis Operativo** permite evaluar el desempeño operativo de los recursos involucrados en la ejecución de los viajes.
 
-![Figura 72. Dashboard (Análisis Operativo)](imagenes/IMG-52.png){#fig-dashboard-analisis-operativo}
+![Dashboard (Análisis Operativo)](imagenes/IMG-52.png){#fig-dashboard-analisis-operativo}
 
 **Operadores del período**
 
@@ -116,7 +116,7 @@ Muestra una matriz de calor con la actividad mensual de cada operador. La intens
 
 La pestaña **Rentabilidad** permite analizar el desempeño financiero de la operación.
 
-![Figura 73. Dashboard (Rentabilidad)](imagenes/IMG-53.png){#fig-dashboard-rentabilidad}
+![Dashboard (Rentabilidad)](imagenes/IMG-53.png){#fig-dashboard-rentabilidad}
 
 **Margen porcentual por cliente**
 
@@ -132,4 +132,4 @@ La pestaña **Proveedores y Equipos** concentra la información relacionada con 
 
 En esta vista se muestran los indicadores, tablas o gráficas disponibles para analizar la utilización de equipos asociados a cada proveedor, considerando los filtros aplicados. La información presentada dependerá de los datos registrados en el sistema.
 
-![Figura 74. Dashboard (Proveedores y equipo)](imagenes/IMG-54.png){#fig-dashboard-proveedores-equipo}
+![Dashboard (Proveedores y equipo)](imagenes/IMG-54.png){#fig-dashboard-proveedores-equipo}

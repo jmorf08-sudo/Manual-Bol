@@ -2,7 +2,7 @@
 
 El Panel de Notificaciones permite consultar de forma centralizada los eventos relevantes generados por el sistema, como actualizaciones de viajes, cartas de instrucción, asignaciones de operadores y equipos, así como cambios en referencias y otros procesos operativos.
 
-![Figura 83. Panel de notificaciones](imagenes/IMG-63.png){#fig-panel-notificaciones}
+![Panel de notificaciones](imagenes/IMG-63.png){#fig-panel-notificaciones}
 
 ## Acceso
 
@@ -39,11 +39,11 @@ El botón **Marcar todo como leído** cambia el estado de todas las notificacion
 
 El botón **Filtro** permite aplicar criterios adicionales para visualizar únicamente determinados tipos de notificaciones, de acuerdo con la configuración disponible en el sistema.
 
-![Figura 84. Filtro notificaciones](imagenes/IMG-64.png){#fig-filtro-notificaciones}
+![Filtro notificaciones](imagenes/IMG-64.png){#fig-filtro-notificaciones}
 
 **Información de cada notificación**
 
-![Figura 85. Detalle notificación](imagenes/IMG-65.png){#fig-detalle-notificacion}
+![Detalle notificación](imagenes/IMG-65.png){#fig-detalle-notificacion}
 
 Cada registro muestra información relevante del evento, incluyendo:
 
